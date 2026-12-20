@@ -1,0 +1,10 @@
+# Plan de scènes — Happy New Year 2027
+
+Direction commune : récit éditorial nocturne aux contours fins, ciel bleu encre, lumières profondes et reflets champagne; la température varie par chapitre. Chaque décor conserve une zone calme pour la typographie HTML et ne contient aucun texte intégré.
+
+1. **Minuit — couverture cinématographique.** Plan large sur une ville lointaine sous un ciel indigo; feux discrets au-dessus de l’horizon et espace de titre/compte à rebours dans la partie haute. Un avant-plan architectural transparent, ancré en bas, approche le bord inférieur du titre.
+2. **La ville s’éveille.** Vue de terrasse, lumières cuivre et prune, skyline lointaine; zone textuelle calme à droite. Rampe et détail de terrasse séparés en plan intermédiaire.
+3. **L’instant suspendu.** Quai bleu pétrole et turquoise, reflets sur l’eau, feu d’artifice frais à l’horizon; zone textuelle à gauche. Éléments de rive détachés au premier plan.
+4. **2027, en lumière.** Finale magenta, or et bleu profond avec ville, feux et reflets; ouverture centrale réservée au message. Silhouettes et confettis détachés le long des bords.
+
+Chaque scène est composée d’un plan lointain opaque `z-scene`, d’une silhouette ancrée au bord en plan transparent `z-mid`, et de détails proches du cadre en `z-near`. La séparation, les versions mobiles verticales et les fondus restent synchronisés au défilement; aucune transition ne crée de couture rectiligne. Le texte et le compte à rebours restent des éléments HTML. **Limitation de cette exécution :** le quota gratuit Nano Banana 3 a bloqué la génération avant création de tout fichier; les trois plans sont ici des illustrations SVG élaborées par code. Cette solution de repli conserve la structure attendue, mais ne satisfait pas encore la provenance Nano Banana 3 prévue.
