@@ -192,7 +192,7 @@ Pour chaque tâche terminée, ajouter une entrée contenant au minimum :
 Avant de reprendre le travail :
 
 1. Lire intégralement `CHECKLIST.md`.
-2. Vérifier la branche courante, le HEAD, `git status), les branches distantes et les éventuelles opérations Git en cours.
+2. Vérifier la branche courante, le HEAD, `git status`, les branches distantes et les éventuelles opérations Git en cours.
 3. Vérifier que le commit et les tests rapportés existent réellement.
 4. Comparer l'état Git avec la dernière passation; signaler toute divergence.
 5. Relire les décisions et autorisations du Validator; une autorisation ancienne ne s'étend pas automatiquement à un nouveau périmètre.
