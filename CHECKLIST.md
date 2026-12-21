@@ -161,7 +161,7 @@ Pour chaque tâche terminée, ajouter une entrée contenant au minimum :
 - **Lot actif :** aucun.
 - **Tâche active :** aucune.
 - **Branche active vérifiée :** `docs/session-continuity-checklist` (branche de documentation créée pour cette checklist).
-- **HEAD vérifié après création :** à renseigner à partir du résultat du commit de création.
+- **Commits de création/correction de la checklist :** `7042883d28a52c601923d49ff90d8d46bc5a0fe8` (création), puis `81625fe81329c40b3e15b00d45e965c6cc2b52bf` (correction de la consigne `git status`).
 - **Dernier commit de tâche :** aucun.
 - **Tests exécutés :** aucun test applicatif; seule la création de ce document est visée.
 - **Résultats :** checklist créée; aucun code applicatif, merge, tag ou déploiement effectué par cette opération.
