@@ -57,7 +57,7 @@ h1, h2, p { margin-top: 0; }
 .scene-copy h2 span { color: var(--gold-bright); }
 .scene-copy > p:not(.eyebrow) { max-width: 30rem; margin-bottom: 0; color: rgba(248,244,237,.85); font-size: clamp(1rem, 1.3vw, 1.2rem); line-height: 1.65; }
 .copy-finale .eyebrow { justify-content: center; }
-.copy-finale .scene-copy > p { margin-left: auto; margin-right: auto; }
+.copy-finale > p:not(.eyebrow) { margin-left: auto; margin-right: auto; }
 .text-link { display: inline-flex; align-items: center; gap: 1rem; margin-top: 2rem; padding: 0 0 .5rem; border: 0; border-bottom: 1px solid var(--line); color: var(--gold-bright); background: transparent; font-size: .88rem; letter-spacing: .04em; }
 .text-link span, .header-action span { font-size: 1rem; transition: transform .2s ease; }
 .text-link:hover span, .header-action:hover span { transform: translate(3px, -3px); }

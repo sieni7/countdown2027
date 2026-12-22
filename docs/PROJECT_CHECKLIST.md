@@ -10,11 +10,11 @@
 | Élément | Valeur |
 |---|---|
 | Phase active | Phase 1 — finalisation et stabilisation |
-| Statut général | Référentiel documentaire initial créé ; développement non démarré |
-| Dernier GO du Validator | GO — opération documentaire initiale uniquement |
+| Statut général | Lot A exécuté sur `dev_sprint_1` ; audit indépendant et intégration en attente |
+| Dernier GO du Validator | GO WITH RESERVES — Lot A uniquement, S1-T01 à S1-T03 |
 | Branche de référence | `main` |
 | SHA de référence | `35d82d0eacf5d3b7fb756586f47c28471c81a898` |
-| Branche de travail | `docs/project-governance` |
+| Branche de travail | `dev_sprint_1` |
 | Branche de production | `main` |
 | Dernier SHA de production connu | `35d82d0eacf5d3b7fb756586f47c28471c81a898` |
 | Dernier déploiement de production | Non vérifié dans cette opération |
@@ -25,15 +25,15 @@
 
 | Élément | Valeur |
 |---|---|
-| Sprint | Sprint 1 — stabilisation Phase 1, préparation uniquement |
-| Objectif | Traiter les lots Phase 1 après autorisation distincte |
-| Branche | À créer après validation du référentiel documentaire |
-| SHA initial | À définir au lancement du Sprint 1 |
+| Sprint | Sprint 1 — Lot A exécuté, audit en attente |
+| Objectif | S1-T01, S1-T02 et S1-T03 uniquement |
+| Branche | `dev_sprint_1` |
+| SHA initial | `fdf3cc00823cfcf6db7b81f696df2fd5ba3cc615` |
 | Dernier SHA local | Commit documentaire à créer dans cette branche |
 | Dernier SHA distant | Aucun push effectué |
-| Dernière tâche terminée | Référentiel documentaire initial |
-| Tâche en cours | Aucune |
-| Prochaine action | Attendre la décision du Validator |
+| Dernière tâche terminée | S1-T03 — contrat temporel `Africa/Abidjan` |
+| Tâche en cours | Rapport et contrôle final du Lot A |
+| Prochaine action | Audit indépendant puis décision du Validator |
 | État Netlify | Aucun Deploy Preview demandé |
 
 ## Suivi de l’opération documentaire initiale
@@ -59,12 +59,12 @@
 
 ## Reprise
 
-- **Dernière opération effectuée :** création du référentiel documentaire sur `docs/project-governance`.
-- **Dernière opération confirmée :** commit documentaire local créé ; contrôle final à consigner avant arrêt.
-- **Prochaine action précise :** attendre la décision du Validator ; aucun push, merge ou développement fonctionnel.
+- **Dernière opération effectuée :** exécution contrôlée de S1-T01 à S1-T03 sur `dev_sprint_1`.
+- **Dernière opération confirmée :** tests temporels et contrôles visuels du Lot A passés ; rapport à finaliser.
+- **Prochaine action précise :** contrôle final, commit du Lot A, puis audit indépendant ; aucun merge, push vers `main` ou Lot B.
 - **Difficultés connues :** le Deploy Preview n’a pas été demandé et aucun push n’est autorisé.
 - **Fichiers de référence :** `docs/PROJECT_GOVERNANCE.md`, `docs/PHASE2_BACKLOG.md`, `docs/sprints/sprint_1/README.md`, `docs/sprints/sprint_1/TASKS.md`.
-- **Consigne indispensable :** ne pas modifier les fichiers fonctionnels, ne pas fusionner, ne pas pousser et ne pas démarrer le Sprint 1 sans GO distinct.
+- **Consigne indispensable :** ne pas fusionner, ne pas pousser vers `origin/main`, ne pas déployer et ne pas démarrer le Lot B sans nouveau GO.
 
 ---
 

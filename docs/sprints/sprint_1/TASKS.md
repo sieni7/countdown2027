@@ -1,7 +1,7 @@
 # Sprint 1 — tâches préparatoires
 
 **Identifiant documentaire :** S1-TASKS-20261222-001
-**Statut :** non exécuté
+**Statut :** Lot A exécuté pour S1-T01 à S1-T03 ; audit indépendant et intégration encore en attente
 **Branche prévue :** `dev_sprint_1`
 
 Les tâches sont listées pour cadrage uniquement. Aucune case ne doit être cochée avant l’autorisation de lancement du Sprint 1.
@@ -14,7 +14,7 @@ Les tâches sont listées pour cadrage uniquement. Aucune case ne doit être coc
 - **Objectif :** appliquer les règles `.cover-title` au `<h1>` et vérifier le rendu.
 - **Critères :** titre correct sur desktop et mobile ; aucun débordement ; aucune scène régressée.
 - **Tests :** inspection HTML/CSS, vérification visuelle aux résolutions prévues.
-- **État :** [ ] non démarrée.
+- **État :** [x] exécutée dans le Lot A.
 
 ### S1-T02 — Corriger le sélecteur du texte final
 
@@ -22,7 +22,7 @@ Les tâches sont listées pour cadrage uniquement. Aucune case ne doit être coc
 - **Objectif :** appliquer effectivement le centrage et les dimensions du texte final.
 - **Critères :** texte lisible et correctement positionné sur les quatre formats ciblés.
 - **Tests :** vérification visuelle et contrôle du diff limité au périmètre.
-- **État :** [ ] non démarrée.
+- **État :** [x] exécutée dans le Lot A.
 
 ### S1-T03 — Formaliser le contrat temporel `Africa/Abidjan`
 
@@ -30,7 +30,7 @@ Les tâches sont listées pour cadrage uniquement. Aucune case ne doit être coc
 - **Objectif :** isoler le calcul de l’échéance dans le fuseau de référence.
 - **Critères :** le fuseau du navigateur ne modifie jamais le moment cible ; le fuseau de référence est visible dans l’interface.
 - **Tests :** simulations de plusieurs fuseaux et tests de frontière.
-- **État :** [ ] non démarrée.
+- **État :** [x] exécutée dans le Lot A.
 
 ### S1-T04 — Gérer les états avant, pendant et après l’échéance
 
