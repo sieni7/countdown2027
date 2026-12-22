@@ -29,7 +29,7 @@
 | Objectif | S1-T01, S1-T02 et S1-T03 uniquement |
 | Branche | `dev_sprint_1` |
 | SHA initial | `fdf3cc00823cfcf6db7b81f696df2fd5ba3cc615` |
-| Dernier SHA local | Commit documentaire à créer dans cette branche |
+| Dernier SHA local | `a6ef29f5d25d21a55b9dd1bdff1441d734f0a43b` |
 | Dernier SHA distant | Aucun push effectué |
 | Dernière tâche terminée | S1-T03 — contrat temporel `Africa/Abidjan` |
 | Tâche en cours | Rapport et contrôle final du Lot A |
@@ -55,13 +55,13 @@
 | ID | Description | Gravité | Bloquante | Décision | Statut |
 |---|---|---|---|---|---|
 | DOC-20261222-001 | Le déploiement Netlify et sa configuration n’ont pas été vérifiés pendant l’opération documentaire. | faible | non | À vérifier dans un sprint autorisé ou lors du contrôle de livraison. | ouverte |
-| DOC-20261222-002 | Aucun développement fonctionnel n’est autorisé avant une nouvelle décision du Validator. | information | non | Respecter le périmètre documentaire. | ouverte |
+| S1-R-002 | Le Lot B reste interdit sans nouvelle décision du Validator. | information | non | Respecter l’acceptation indépendante des lots. | ouverte |
 
 ## Reprise
 
 - **Dernière opération effectuée :** exécution contrôlée de S1-T01 à S1-T03 sur `dev_sprint_1`.
-- **Dernière opération confirmée :** tests temporels et contrôles visuels du Lot A passés ; rapport à finaliser.
-- **Prochaine action précise :** contrôle final, commit du Lot A, puis audit indépendant ; aucun merge, push vers `main` ou Lot B.
+- **Dernière opération confirmée :** rapport du Lot A commité sur `a6ef29f5d25d21a55b9dd1bdff1441d734f0a43b`.
+- **Prochaine action précise :** audit indépendant puis décision du Validator ; aucun merge, push vers `main` ou Lot B.
 - **Difficultés connues :** le Deploy Preview n’a pas été demandé et aucun push n’est autorisé.
 - **Fichiers de référence :** `docs/PROJECT_GOVERNANCE.md`, `docs/PHASE2_BACKLOG.md`, `docs/sprints/sprint_1/README.md`, `docs/sprints/sprint_1/TASKS.md`.
 - **Consigne indispensable :** ne pas fusionner, ne pas pousser vers `origin/main`, ne pas déployer et ne pas démarrer le Lot B sans nouveau GO.
