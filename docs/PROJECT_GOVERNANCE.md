@@ -51,7 +51,24 @@ Le commit documentaire initial doit utiliser exactement le message suivant :
 docs(project): establish execution governance and continuity checklist
 ```
 
-Aucun push vers `origin/main`, aucun merge et aucun démarrage du Sprint 1 ne sont autorisés par la présente opération.
+### Sauvegarde distante systématique
+
+Tout commit de travail doit être suivi immédiatement d’un push vérifié vers la branche distante GitHub correspondante. Cette règle s’applique à tous les sprints, lots, branches de développement et travaux correctifs.
+
+La séquence obligatoire est la suivante :
+
+1. effectuer les modifications autorisées ;
+2. vérifier les modifications et les contrôles applicables ;
+3. créer le commit ;
+4. pousser immédiatement ce commit vers la branche distante correspondante ;
+5. vérifier que le SHA distant correspond exactement au SHA local ;
+6. poursuivre le travail uniquement après confirmation de la sauvegarde distante.
+
+Un commit local non poussé constitue un état de travail local, et non une sauvegarde sécurisée.
+
+En cas d’expiration de token, d’échec d’authentification, d’indisponibilité réseau ou d’incident de l’environnement d’exécution, conserver le dépôt local, les modifications et les commits existants. Ne jamais supprimer ni réinitialiser le travail pour tenter de résoudre l’incident. Signaler le blocage et le dernier SHA local, rétablir l’accès distant avant de poursuivre, puis pousser les commits existants sans les recréer ni modifier leur historique. La reprise doit rester possible depuis une autre machine à partir du dépôt GitHub.
+
+Les interdictions de fusion dans `main`, de push vers `origin/main` et de démarrage d’un lot non autorisé restent applicables selon la décision du Validator en vigueur.
 
 ## Cycle obligatoire d’une tâche
 
