@@ -1,0 +1,91 @@
+# Countdown2027 — registre des décisions et des régularisations
+
+**Identifiant documentaire :** REG-20261223-001
+**Version :** 1.0
+**Date :** 23 décembre 2026
+**Projet :** Countdown2027 — `sieni7/countdown2027`
+**Branche :** `dev_sprint_1`
+**Portée :** documentaire et contractuelle uniquement. Aucune modification fonctionnelle, aucun asset, aucune configuration Netlify, aucun test applicatif et aucune modification de `main`.
+
+## 1. Objet et autorité
+
+Ce registre consigne les décisions prises par le Validator le 23 décembre 2026 (R-03 et R-04), le traitement documentaire des réserves D-01 à D-09, les réserves résiduelles et les références de commits.
+
+Le Builder consigne les décisions du Validator et l’état des corrections documentaires. Il ne prononce ni l’acceptation d’une réserve, ni la clôture du Lot A, ni la validation globale du Sprint 1. Seul le Validator peut accepter ou clôturer une réserve ; l’Auditor indépendant vérifie les corrections en lecture seule.
+
+## 2. Références Git
+
+| Élément | SHA | Rôle |
+|---|---|---|
+| `main` / `origin/main` | `fdf3cc00823cfcf6db7b81f696df2fd5ba3cc615` | Production ; inchangée |
+| Commit d’implémentation du Lot A | `e5a995359891fd73dfed5c73ebaf6a47f90c5961` | `feat(sprint-1): stabilize visual and temporal contract` |
+| Rapport initial du Lot A | `a6ef29f5d25d21a55b9dd1bdff1441d734f0a43b` | Ajout de `LOT_A_REPORT.md` |
+| Mise à jour de la checklist | `df884258ca33b42677f79f2f1db737834a0c8323` | `PROJECT_CHECKLIST.md` |
+| Commit audité du Lot A | `9e3816aa21c329dbfbf5ce377c236ce467aa498e` | Unique commit audité et référence du `GO WITH RESERVES` |
+| Consignation du rapport d’audit | `440e1a0602445eec551ee6dd53541470c7546a2d` | Archivage, hors périmètre audité |
+| Réconciliation documentaire | `16cef6005b8c1c0c35208db29c7c2ce3cd9825c4` | Rapport d’audit déplacé dans `docs/sprint_reports/` ; HEAD de départ de la présente régularisation |
+| Régularisation documentaire | Commit qui introduit ce registre | Voir l’historique Git de `dev_sprint_1` et le rapport de mission pour le SHA exact |
+
+## 3. Décisions du Validator du 23 décembre 2026
+
+### R-03 — Durée de l’état AT
+
+**Durée normative : 60 secondes à compter de l’instant cible.**
+
+Le contrat doit préciser que :
+
+- l’instant cible déclenche l’état `AT` ;
+- `AT` est maintenu pendant 60 secondes ;
+- à l’issue des 60 secondes, passage à l’état `AFTER` ;
+- une ouverture tardive de la page ne doit jamais simuler artificiellement l’état `AT` ;
+- la reprise après suspension d’onglet doit respecter l’instant réel.
+
+**Statut d’intégration :** décision consignée dans les documents. Aucune modification du code du compteur n’est autorisée dans cette mission documentaire. Le comportement actuellement audité (commit `9e3816a`) ne réalise pas toute la sémantique normative : `AT` a été observé sur un tick de franchissement puis `AFTER` sur les ticks suivants de la fenêtre, et le code revient à `BEFORE` vers l’année suivante à `eventTarget + 60 s`. L’écart est documenté dans `docs/sprints/sprint_1/TASKS.md` (S1-T04) et reste **ouvert** pour un lot fonctionnel autorisé.
+
+### R-04 — Fuseau horaire
+
+**Formulation officielle à utiliser exactement :**
+
+> Heure de référence : Abidjan (Africa/Abidjan, UTC+00:00).
+
+Le fuseau de référence du compte à rebours est `Africa/Abidjan`. Il n’est jamais remplacé par le fuseau local du visiteur. Le comportement technique déjà audité ne doit pas être modifié sans autorisation distincte.
+
+**Statut d’intégration :** décision consignée dans les documents de référence. L’interface (`index.html`, `app.js`) conserve la mention antérieure `Africa/Abidjan` car aucune modification fonctionnelle n’est autorisée dans cette mission. La mise en œuvre visible de la formulation officielle dans l’interface reste **ouverte** et devra être planifiée dans un lot fonctionnel autorisé, sans changement du fuseau de référence.
+
+## 4. Traitement documentaire des réserves D-01 à D-09
+
+| ID | Document / constat | Traitement réalisé | Preuve | Statut |
+|---|---|---|---|---|
+| D-01 | `requirements.md` — « minuit selon l’heure locale du visiteur » | Référence `Africa/Abidjan` (UTC+00:00) rétablie ; formulation officielle R-04 rappelée ; le fuseau local ne modifie jamais la cible | `requirements.md` | Corrigée — vérification indépendante en attente |
+| D-02 | `README.md` — « minuit local » | Remplacé par « minuit, heure de référence Abidjan (Africa/Abidjan, UTC+00:00) » ; formulation officielle R-04 ajoutée | `README.md` | Corrigée — vérification indépendante en attente |
+| D-03 | `docs/PROJECT_CHECKLIST.md` — SHA, pushes, statut et production obsolètes | Distinction explicite entre commit audité `9e3816a`, commit de réconciliation `16cef60`, HEAD de départ `16cef60`, `main`/`origin/main` `fdf3cc0` ; statut Lot A `GO WITH RESERVES` ; Sprint 1 global non validé ; historique initial conservé et annoté | `docs/PROJECT_CHECKLIST.md` | Corrigée — vérification indépendante en attente |
+| D-04 | `docs/sprints/sprint_1/README.md` — statut « non démarré » | Statut mis à jour : Lot A exécuté et accepté avec réserves ; Sprint 1 global non validé ; S1-T04 à S1-T10 et Lot B non autorisés ; aucune fusion vers `main` autorisée ; historique conservé | `docs/sprints/sprint_1/README.md` | Corrigée — vérification indépendante en attente |
+| D-05 | `docs/sprints/sprint_1/TASKS.md` — contradiction en-tête/pied | Statuts différenciant exécution, audit et acceptation par le Validator ; pied et en-tête harmonisés ; une case cochée ne vaut pas validation globale | `docs/sprints/sprint_1/TASKS.md` | Corrigée — vérification indépendante en attente |
+| D-06 | `TASKS.md` S1-T04 — recouvrement et sémantique non spécifiée | Distinction entre comportements déjà implémentés/observés pendant le Lot A, périmètre complet restant de S1-T04 et règle normative R-03 des 60 secondes ; S1-T04 non déclarée terminée ni validée | `docs/sprints/sprint_1/TASKS.md` (S1-T04) | Corrigée — vérification indépendante en attente ; écart fonctionnel R-03 ouvert |
+| D-07 | `docs/PHASE2_BACKLOG.md` P2-24 — affichage encore « à arbitrer » | P2-24 actualisé : référence déjà affichée en Phase 1 et formulation officielle arrêtée par R-04 ; seules d’éventuelles améliorations de présentation restent à arbitrer, sans changement de référence ni sélecteur de fuseau | `docs/PHASE2_BACKLOG.md` | Corrigée — vérification indépendante en attente |
+| D-08 | `LOT_A_REPORT.md` — preuves originales introuvables et traçabilité insuffisante | Inventaire des artefacts disponibles établi avec origine, emplacement, type, récupérabilité et empreintes SHA-256 ; preuves originales Builder signalées introuvables ; dossier pérenne proposé | `docs/evidence/EVIDENCE_INDEX.md` | **Ouverte** — inventaire et proposition livrés ; archivage pérenne à autoriser ; preuves originales Builder introuvables. Non clôturée |
+| D-09 | Périmètre du commit de gouvernance `9e3816a` | Constat vérifié via `git show --name-status` : `9e3816a` ne modifie que `docs/PROJECT_GOVERNANCE.md` (règle de sauvegarde distante), hors des 5 fichiers du commit d’implémentation `e5a9953` ; précision ajoutée dans un addendum traçable sans réécrire le rapport initial ni les constats de l’Auditor | Addendum dans `docs/sprints/sprint_1/LOT_A_REPORT.md` | Corrigée — vérification indépendante en attente |
+
+## 5. Réserves résiduelles
+
+| ID | Objet | Statut | Justification |
+|---|---|---|---|
+| R-01 | Continuité de `AT` et confirmation temps réel | Ouverte (non bloquante) | Audit C-04 à C-06 PASS avec horloge simulée dans navigateur réel ; confirmation réelle au 1er janvier 2027 encore à effectuer (limite L-1) |
+| R-02 | Suspension/reprise d’onglet | Ouverte (non bloquante) | Audit C-07 PASS avec observations ; un onglet caché peut manquer `AT` ; à traiter avec la règle R-03 dans S1-T04 (non autorisée) |
+| R-03 | Durée normative de l’état `AT` | Décision enregistrée ; mise en conformité ouverte | Décision Validator du 23 décembre 2026 consignée ; le code audité ne couvre pas encore toute la sémantique 60 s puis `AFTER` ; aucune modification de code autorisée dans cette mission |
+| R-04 | Formulation officielle du fuseau | Décision enregistrée ; mise en œuvre visible ouverte | Formulation officielle : « Heure de référence : Abidjan (Africa/Abidjan, UTC+00:00). » ; interface non modifiée dans cette mission documentaire ; mise en œuvre à autoriser |
+| D-08 | Traçabilité des preuves | Ouverte | Inventaire et proposition de dossier pérenne livrés ; preuves originales Builder introuvables ; artefacts temporaires non encore archivés |
+| DOC-20261222-001 | Configuration et déploiement Netlify non vérifiés | Ouverte (non bloquante) | Aucun déploiement ni vérification Netlify dans cette mission |
+| S1-R-002 | Lot B interdit sans nouvelle décision du Validator | Ouverte (information) | Aucun démarrage du Lot B |
+
+## 6. Limites de la présente régularisation
+
+- Aucune modification de `app.js`, `index.html`, `styles.css`, des assets, de la configuration Netlify, des tests applicatifs ou de `main`.
+- Aucune fusion, aucun tag, aucun déploiement, aucun force push, aucune réécriture d’historique.
+- Aucune tâche S1-T04 à S1-T10 ni aucun Lot B/C/D n’est démarré.
+- Aucune clôture du Lot A ni validation globale du Sprint 1 n’est prononcée.
+- Le commit de régularisation documentaire doit être poussé immédiatement sur `origin/dev_sprint_1` et les SHA local/distant vérifiés égaux.
+
+---
+
+*Identifiant documentaire : REG-20261223-001 — registre des décisions et régularisations documentaires du 23 décembre 2026.*

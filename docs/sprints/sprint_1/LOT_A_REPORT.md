@@ -101,3 +101,32 @@ Contrôles effectués :
 Le Lot A est arrêté après exécution de son périmètre autorisé. Aucun push de `dev_sprint_1`, aucun push vers `origin/main`, aucune fusion, aucun déploiement et aucun démarrage du Lot B ne sont autorisés par cette opération.
 
 Le rapport est remis à l’Auditor pour vérification indépendante. L’intégration dans `main` reste soumise à une décision ultérieure du Validator.
+
+---
+
+## Addendum de traçabilité — régularisation documentaire du 23 décembre 2026
+
+> Cet addendum est ajouté après l’audit indépendant. Il ne réécrit ni le rapport original du 22 décembre 2026, ni les constats de l’Auditor consignés dans `docs/sprint_reports/AUDIT_INDEPENDANT_LOT_A_2026-12-23.md`, ni le périmètre de l’audit. Le commit audité reste `9e3816aa21c329dbfbf5ce377c236ce467aa498e`.
+
+### D-09 — Périmètre réel des modifications documentaires
+
+Vérification effectuée avec `git show --name-status` sur l’historique de `dev_sprint_1` :
+
+- **`e5a995359891fd73dfed5c73ebaf6a47f90c5961`** (implémentation du Lot A) : modifie 5 fichiers — `app.js`, `index.html`, `styles.css`, `docs/PROJECT_CHECKLIST.md`, `docs/sprints/sprint_1/TASKS.md`. Cette liste correspond aux « Fichiers modifiés » du rapport initial.
+- **`a6ef29f5d25d21a55b9dd1bdff1441d734f0a43b`** : ajoute le présent rapport (`docs/sprints/sprint_1/LOT_A_REPORT.md`).
+- **`df884258ca33b42677f79f2f1db737834a0c8323`** : met à jour `docs/PROJECT_CHECKLIST.md`.
+- **`9e3816aa21c329dbfbf5ce377c236ce467aa498e`** (commit audité, commit de gouvernance) : modifie **uniquement** `docs/PROJECT_GOVERNANCE.md` (règle de sauvegarde distante systématique ; 18 ajouts, 1 suppression). Ce fichier n’apparaissait pas dans la liste du rapport initial car il a été modifié après la rédaction du rapport. Il fait partie de l’arbre audité `9e3816a` mais pas du commit d’implémentation `e5a9953`.
+- **`440e1a0602445eec551ee6dd53541470c7546a2d`** et **`16cef6005b8c1c0c35208db29c7c2ce3cd9825c4`** : consignation puis réconciliation du rapport d’audit dans `docs/sprint_reports/`. Ces commits sont postérieurs à l’audit, hors périmètre audité, et ne modifient ni la décision ni les réserves.
+
+Les mentions « aucun push … autorisé » figurant dans le corps du rapport initial décrivent l’opération du 22 décembre 2026 avant l’ajout de la règle de sauvegarde distante systématique par `9e3816a`. Depuis, cette règle s’applique à `origin/dev_sprint_1` ; aucun push vers `origin/main`, aucune fusion, aucun tag et aucun déploiement n’ont eu lieu.
+
+### D-08 — Preuves
+
+- Les preuves originales déclarées le 22 décembre 2026 (`/tmp/countdown-lot-a-shots/*.png` et harnais Node) sont **introuvables** lors de l’inventaire du 23 décembre 2026 : les emplacements `C:\tmp\countdown-lot-a-shots` et `%TEMP%\countdown-lot-a-shots` notamment sont absents. Elles ne sont ni recréées ni présentées comme disponibles.
+- Les constats techniques du Lot A ont été reproduits indépendamment par l’Auditor dans un navigateur réel ; ses artefacts sont inventoriés dans `docs/evidence/EVIDENCE_INDEX.md`.
+- Une reproduction indépendante complémentaire du Builder (harnais Node et capture Chrome headless) est inventoriée dans le même index, avec provenance, taille et empreinte SHA-256 ; elle n’est pas présentée comme une preuve originale.
+- Dossier pérenne proposé : `docs/evidence/lot-a/` (structure et règles dans `docs/evidence/EVIDENCE_INDEX.md`). L’archivage effectif des artefacts temporaires n’est pas réalisé dans cette mission documentaire. **D-08 reste ouverte** tant que l’archivage pérenne et le statut des preuves originales introuvables ne sont pas arbitrés.
+
+---
+
+*Addendum de traçabilité du 23 décembre 2026 — réserve documentaire D-08/D-09 ; aucune modification fonctionnelle.*

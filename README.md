@@ -1,6 +1,8 @@
 # Happy New Year 2027
 
-Expérience web statique en quatre chapitres : compte à rebours jusqu’au 1er janvier 2027 à minuit local, parallaxe multi-plans, variantes mobiles portrait et prise en charge de `prefers-reduced-motion`.
+Expérience web statique en quatre chapitres : compte à rebours jusqu’au 1er janvier 2027 à minuit, heure de référence Abidjan (`Africa/Abidjan`, UTC+00:00), parallaxe multi-plans, variantes mobiles portrait et prise en charge de `prefers-reduced-motion`.
+
+> Heure de référence : Abidjan (Africa/Abidjan, UTC+00:00).
 
 ## Lancer localement
 

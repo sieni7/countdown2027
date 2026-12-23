@@ -1,7 +1,7 @@
 # Countdown2027 — gouvernance du projet
 
 **Identifiant documentaire :** GOV-20261222-001
-**Version :** 1.0
+**Version :** 1.1 — révision documentaire du 23 décembre 2026
 **Date de création :** 22 décembre 2026
 **Dépôt :** `sieni7/countdown2027`
 **Application :** https://countdown2k27.netlify.app/
@@ -114,12 +114,29 @@ Les branches de sprint peuvent déclencher un Deploy Preview si Netlify le perme
 
 L’intégration dans `main` est une décision humaine. Après audit, le Builder présente le verdict, le SHA, les tests, les réserves et la proposition d’intégration. Seul le Validator peut ordonner le merge et le push vers `origin/main`.
 
+## Registre des décisions et régularisations (révision du 23 décembre 2026)
+
+Les décisions du Validator et le suivi des réserves sont consignés dans `docs/DECISION_REGISTER.md` (`REG-20261223-001`). L’inventaire des preuves est consigné dans `docs/evidence/EVIDENCE_INDEX.md` (`EVD-20261223-001`). Cette révision est exclusivement documentaire et contractuelle : elle ne modifie aucun fichier applicatif, aucun asset, aucune configuration Netlify, aucun test applicatif et aucune branche `main`.
+
+### Décisions du Validator enregistrées
+
+- **R-03 — Durée de l’état AT.** Durée normative : **60 secondes** à compter de l’instant cible. L’instant cible déclenche l’état `AT` ; `AT` est maintenu pendant 60 secondes ; à l’issue des 60 secondes, passage à l’état `AFTER`. Une ouverture tardive de la page ne doit jamais simuler artificiellement l’état `AT`. La reprise après suspension d’onglet doit respecter l’instant réel.
+- **R-04 — Fuseau horaire.** Formulation officielle à utiliser exactement : « Heure de référence : Abidjan (Africa/Abidjan, UTC+00:00). » Le fuseau de référence du compte à rebours reste `Africa/Abidjan` et n’est jamais remplacé par le fuseau local du visiteur. Le comportement technique déjà audité ne doit pas être modifié sans autorisation distincte.
+
+### Portée de la révision
+
+- La décision du Validator sur le Lot A reste **`GO WITH RESERVES`**, limitée au Lot A (S1-T01 à S1-T03) et au commit audité `9e3816aa21c329dbfbf5ce377c236ce467aa498e`. Elle ne constitue pas un `GO` global et ne valide pas le Sprint 1.
+- Les réserves documentaires D-01 à D-09 ont été traitées documentairement lorsque cela était possible ; elles restent soumises à vérification indépendante. **D-08 reste ouverte** (preuves originales du Builder introuvables, archivage pérenne non encore réalisé).
+- Les décisions R-03 et R-04 sont enregistrées. Leur mise en œuvre complète dans le code ou l’interface n’est pas autorisée dans la révision documentaire et reste ouverte pour un lot fonctionnel autorisé.
+- `main` / `origin/main` reste au SHA `fdf3cc00823cfcf6db7b81f696df2fd5ba3cc615`. Aucune fusion vers `main`, aucun tag, aucun déploiement, aucun démarrage de S1-T04 à S1-T10 ni du Lot B n’est autorisé.
+- Tout commit de cette révision documentaire doit être immédiatement poussé vers `origin/dev_sprint_1`, puis les SHA local et distant doivent être vérifiés égaux.
+
 ## Continuité et reprise
 
-Toute reprise commence par la lecture de `docs/PROJECT_CHECKLIST.md`, du rapport du sprint actif et de la spécification de la tâche. L’état réel de Git et le SHA distant vérifié priment sur les déclarations documentaires en cas de divergence.
+Toute reprise commence par la lecture de `docs/PROJECT_CHECKLIST.md`, du rapport du sprint actif, du registre `docs/DECISION_REGISTER.md` et de la spécification de la tâche. L’état réel de Git et le SHA distant vérifié priment sur les déclarations documentaires en cas de divergence.
 
 La checklist doit rester à jour après chaque tâche, commit, push, audit, décision ou intégration.
 
 ---
 
-*Identifiant documentaire : GOV-20261222-001 — document de gouvernance initiale.*
+*Identifiant documentaire : GOV-20261222-001 — version 1.1, révision documentaire du 23 décembre 2026 (décisions R-03/R-04 et régularisation D-01 à D-09).*
