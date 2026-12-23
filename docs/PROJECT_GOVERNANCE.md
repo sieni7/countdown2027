@@ -1,7 +1,7 @@
 # Countdown2027 — gouvernance du projet
 
 **Identifiant documentaire :** GOV-20261222-001
-**Version :** 1.1 — révision documentaire du 23 décembre 2026
+**Version :** 1.2 — archivage documentaire D-08 du 23 décembre 2026
 **Date de création :** 22 décembre 2026
 **Dépôt :** `sieni7/countdown2027`
 **Application :** https://countdown2k27.netlify.app/
@@ -126,7 +126,7 @@ Les décisions du Validator et le suivi des réserves sont consignés dans `docs
 ### Portée de la révision
 
 - La décision du Validator sur le Lot A reste **`GO WITH RESERVES`**, limitée au Lot A (S1-T01 à S1-T03) et au commit audité `9e3816aa21c329dbfbf5ce377c236ce467aa498e`. Elle ne constitue pas un `GO` global et ne valide pas le Sprint 1.
-- Les réserves documentaires D-01 à D-09 ont été traitées documentairement lorsque cela était possible ; elles restent soumises à vérification indépendante. **D-08 reste ouverte** (preuves originales du Builder introuvables, archivage pérenne non encore réalisé).
+- Les réserves documentaires D-01 à D-09 ont été traitées documentairement lorsque cela était possible ; elles restent soumises à vérification indépendante. **D-08 n’est pas clôturée** : l’archivage pérenne de 21 fichiers disponibles est réalisé sous `docs/evidence/lot-a/` (`docs/evidence/lot-a/README.md`), mais les preuves originales du Builder restent introuvables et la vérification indépendante ainsi que la décision du Validator restent requises.
 - Les décisions R-03 et R-04 sont enregistrées. Leur mise en œuvre complète dans le code ou l’interface n’est pas autorisée dans la révision documentaire et reste ouverte pour un lot fonctionnel autorisé.
 - `main` / `origin/main` reste au SHA `fdf3cc00823cfcf6db7b81f696df2fd5ba3cc615`. Aucune fusion vers `main`, aucun tag, aucun déploiement, aucun démarrage de S1-T04 à S1-T10 ni du Lot B n’est autorisé.
 - Tout commit de cette révision documentaire doit être immédiatement poussé vers `origin/dev_sprint_1`, puis les SHA local et distant doivent être vérifiés égaux.
@@ -139,4 +139,4 @@ La checklist doit rester à jour après chaque tâche, commit, push, audit, déc
 
 ---
 
-*Identifiant documentaire : GOV-20261222-001 — version 1.1, révision documentaire du 23 décembre 2026 (décisions R-03/R-04 et régularisation D-01 à D-09).*
+*Identifiant documentaire : GOV-20261222-001 — version 1.2 du 23 décembre 2026 ; archivage documentaire D-08 réalisé sans clôture de réserve.*

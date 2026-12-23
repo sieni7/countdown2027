@@ -1,7 +1,7 @@
 # Countdown2027 — registre des décisions et des régularisations
 
 **Identifiant documentaire :** REG-20261223-001
-**Version :** 1.0
+**Version :** 1.1 — archivage D-08 du 23 décembre 2026
 **Date :** 23 décembre 2026
 **Projet :** Countdown2027 — `sieni7/countdown2027`
 **Branche :** `dev_sprint_1`
@@ -63,7 +63,7 @@ Le fuseau de référence du compte à rebours est `Africa/Abidjan`. Il n’est j
 | D-05 | `docs/sprints/sprint_1/TASKS.md` — contradiction en-tête/pied | Statuts différenciant exécution, audit et acceptation par le Validator ; pied et en-tête harmonisés ; une case cochée ne vaut pas validation globale | `docs/sprints/sprint_1/TASKS.md` | Corrigée — vérification indépendante en attente |
 | D-06 | `TASKS.md` S1-T04 — recouvrement et sémantique non spécifiée | Distinction entre comportements déjà implémentés/observés pendant le Lot A, périmètre complet restant de S1-T04 et règle normative R-03 des 60 secondes ; S1-T04 non déclarée terminée ni validée | `docs/sprints/sprint_1/TASKS.md` (S1-T04) | Corrigée — vérification indépendante en attente ; écart fonctionnel R-03 ouvert |
 | D-07 | `docs/PHASE2_BACKLOG.md` P2-24 — affichage encore « à arbitrer » | P2-24 actualisé : référence déjà affichée en Phase 1 et formulation officielle arrêtée par R-04 ; seules d’éventuelles améliorations de présentation restent à arbitrer, sans changement de référence ni sélecteur de fuseau | `docs/PHASE2_BACKLOG.md` | Corrigée — vérification indépendante en attente |
-| D-08 | `LOT_A_REPORT.md` — preuves originales introuvables et traçabilité insuffisante | Inventaire des artefacts disponibles établi avec origine, emplacement, type, récupérabilité et empreintes SHA-256 ; preuves originales Builder signalées introuvables ; dossier pérenne proposé | `docs/evidence/EVIDENCE_INDEX.md` | **Ouverte** — inventaire et proposition livrés ; archivage pérenne à autoriser ; preuves originales Builder introuvables. Non clôturée |
+| D-08 | `LOT_A_REPORT.md` — preuves originales introuvables et traçabilité insuffisante | Archivage pérenne de 21 fichiers disponibles dans `docs/evidence/lot-a/` (17 artefacts originaux de l’Auditor et 4 reproductions indépendantes du Builder) avec provenance, nature, source, taille et SHA-256 avant/après identiques ; preuves originales Builder toujours introuvables et non fabriquées ; dossier `builder-originals/` non créé | `docs/evidence/EVIDENCE_INDEX.md` ; `docs/evidence/lot-a/README.md` ; complément D-08 dans `LOT_A_REPORT.md` | **Archivage réalisé — D-08 non clôturée** ; vérification indépendante et décision du Validator requises ; preuves originales Builder introuvables |
 | D-09 | Périmètre du commit de gouvernance `9e3816a` | Constat vérifié via `git show --name-status` : `9e3816a` ne modifie que `docs/PROJECT_GOVERNANCE.md` (règle de sauvegarde distante), hors des 5 fichiers du commit d’implémentation `e5a9953` ; précision ajoutée dans un addendum traçable sans réécrire le rapport initial ni les constats de l’Auditor | Addendum dans `docs/sprints/sprint_1/LOT_A_REPORT.md` | Corrigée — vérification indépendante en attente |
 
 ## 5. Réserves résiduelles
@@ -74,13 +74,14 @@ Le fuseau de référence du compte à rebours est `Africa/Abidjan`. Il n’est j
 | R-02 | Suspension/reprise d’onglet | Ouverte (non bloquante) | Audit C-07 PASS avec observations ; un onglet caché peut manquer `AT` ; à traiter avec la règle R-03 dans S1-T04 (non autorisée) |
 | R-03 | Durée normative de l’état `AT` | Décision enregistrée ; mise en conformité ouverte | Décision Validator du 23 décembre 2026 consignée ; le code audité ne couvre pas encore toute la sémantique 60 s puis `AFTER` ; aucune modification de code autorisée dans cette mission |
 | R-04 | Formulation officielle du fuseau | Décision enregistrée ; mise en œuvre visible ouverte | Formulation officielle : « Heure de référence : Abidjan (Africa/Abidjan, UTC+00:00). » ; interface non modifiée dans cette mission documentaire ; mise en œuvre à autoriser |
-| D-08 | Traçabilité des preuves | Ouverte | Inventaire et proposition de dossier pérenne livrés ; preuves originales Builder introuvables ; artefacts temporaires non encore archivés |
+| D-08 | Traçabilité des preuves | **Archivage réalisé — non clôturée** | 21 fichiers disponibles archivés sous `docs/evidence/lot-a/` (17 originaux Auditor, 4 reproductions Builder), SHA-256 avant/après identiques ; preuves originales Builder toujours introuvables ; vérification indépendante et décision du Validator en attente |
 | DOC-20261222-001 | Configuration et déploiement Netlify non vérifiés | Ouverte (non bloquante) | Aucun déploiement ni vérification Netlify dans cette mission |
 | S1-R-002 | Lot B interdit sans nouvelle décision du Validator | Ouverte (information) | Aucun démarrage du Lot B |
 
 ## 6. Limites de la présente régularisation
 
 - Aucune modification de `app.js`, `index.html`, `styles.css`, des assets, de la configuration Netlify, des tests applicatifs ou de `main`.
+- L’archivage D-08 copie uniquement des artefacts existants, sans altération ni fabrication ; les preuves originales du Builder restent introuvables et D-08 n’est pas clôturée par le Builder.
 - Aucune fusion, aucun tag, aucun déploiement, aucun force push, aucune réécriture d’historique.
 - Aucune tâche S1-T04 à S1-T10 ni aucun Lot B/C/D n’est démarré.
 - Aucune clôture du Lot A ni validation globale du Sprint 1 n’est prononcée.
@@ -88,4 +89,4 @@ Le fuseau de référence du compte à rebours est `Africa/Abidjan`. Il n’est j
 
 ---
 
-*Identifiant documentaire : REG-20261223-001 — registre des décisions et régularisations documentaires du 23 décembre 2026.*
+*Identifiant documentaire : REG-20261223-001 — version 1.1 du 23 décembre 2026 ; registre des décisions et régularisations documentaires, archivage D-08 sans clôture de réserve.*

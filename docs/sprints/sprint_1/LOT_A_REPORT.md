@@ -130,3 +130,18 @@ Les mentions « aucun push … autorisé » figurant dans le corps du rapport in
 ---
 
 *Addendum de traçabilité du 23 décembre 2026 — réserve documentaire D-08/D-09 ; aucune modification fonctionnelle.*
+
+---
+
+## Complément D-08 — archivage pérenne des preuves (23 décembre 2026)
+
+> Ce complément est ajouté après l’audit indépendant de la régularisation documentaire (`072b96cb3482d2272c186e6d32f219ed9ad764a6`). Il ne modifie ni le rapport initial, ni l’addendum précédent, ni le rapport d’audit canonique, ni les décisions R-03/R-04, ni les réserves R-01/R-02.
+
+- **Archivage effectué :** 21 fichiers ont été copiés octet pour octet dans `docs/evidence/lot-a/` : 17 artefacts originaux de l’Auditor indépendant (`auditor-originals/scripts`, `shots`, `verify`) et 4 reproductions indépendantes du Builder (`reproductions/`). Le manifeste `docs/evidence/lot-a/README.md` consigne pour chacun la nature, l’origine, le contenu, la source temporaire, la taille, la date source observée, le chemin pérenne et les SHA-256 avant/après, identiques.
+- **Décompte vérifié :** 21 fichiers et 21 empreintes SHA-256 calculées avant et après copie (17 valeurs distinctes ; les 4 copies `verify/` sont identiques aux 4 captures `shots/`). Toutes les empreintes avant/après sont identiques ; l’empreinte incomplète de `smoke.js` dans l’index v1.0 a été corrigée après recalcul.
+- **Preuves originales du Builder :** les 4 captures `/tmp/countdown-lot-a-shots/*.png` et le harnais Node déclarés le 22 décembre 2026 restent **introuvables**. Aucun dossier `builder-originals/` n’est créé et aucune reproduction n’est présentée comme un original.
+- **Statut :** l’archivage pérenne est réalisé ; **D-08 n’est pas clôturée par le Builder** et reste soumise à vérification indépendante et à décision du Validator, notamment sur le statut des preuves originales manquantes.
+
+---
+
+*Complément D-08 du 23 décembre 2026 — archivage documentaire des preuves disponibles ; aucune modification fonctionnelle et aucune clôture de réserve prononcée par le Builder.*
