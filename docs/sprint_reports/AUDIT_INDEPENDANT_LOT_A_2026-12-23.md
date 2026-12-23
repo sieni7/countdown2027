@@ -4,11 +4,13 @@
 **Branche :** `dev_sprint_1`
 **Commit audité :** `9e3816aa21c329dbfbf5ce377c236ce467aa498e`
 **Rôle :** Auditor indépendant (lecture seule)
-**Date de consignation :** 23 décembre 2026
+
+> **Distinction des SHA :** `9e3816aa21c329dbfbf5ce377c236ce467aa498e` est l'unique commit audité et l'unique référence de la décision. Tout commit documentaire ultérieur de consignation ou de réconciliation de ce rapport (identifiable dans l'historique Git de `dev_sprint_1`) est un simple acte d'archivage : il ne fait pas partie du périmètre audité, ne modifie ni le verdict, ni les réserves, ni la portée de la décision.
+**Date du rapport :** 23 décembre 2026
 **Décision du Validator :** **GO WITH RESERVES**
 **Périmètre :** Lot A uniquement — tâches S1-T01, S1-T02 et S1-T03 ; réserves R-01, R-02, R-04 ; R-03 identifié comme arbitrage réservé au Validator.
 
-> **Portée de la décision :** le présent document consigne le verdict de l'Auditor (**recommandation technique**) et la décision du Validator (**GO WITH RESERVES, Lot A uniquement**). Cette décision n'est **pas** un `GO` : elle n'autorise ni l'intégration à `main`, ni le Lot B, ni aucun autre lot ou tâche du Sprint 1. Toute extension relève d'une décision ultérieure et explicite du Validator.
+> **Portée de la décision :** la décision **GO WITH RESERVES** concerne **uniquement le Lot A (S1-T01 à S1-T03) et le commit audité `9e3816aa21c329dbfbf5ce377c236ce467aa498e`**. Elle n'est pas un `GO` : elle n'autorise ni l'intégration à `main`, ni le Lot B, ni aucun autre lot ou tâche du Sprint 1, ni déploiement, ni fusion, ni tag. Toute extension relève d'une décision ultérieure et explicite du Validator.
 
 ---
 
@@ -145,13 +147,13 @@ La transition complète `BEFORE → AT → AFTER` n'a été observée qu'avec un
 
 ## 6. Décision du Validator
 
-### **GO WITH RESERVES — Lot A uniquement (S1-T01 à S1-T03)**
+### **GO WITH RESERVES — Lot A uniquement (S1-T01 à S1-T03), commit audité `9e3816aa21c329dbfbf5ce377c236ce467aa498e`**
 
 **Justification :** les 10 contrôles techniques du Lot A sont **PASS** dans un navigateur réel, sans régression fonctionnelle ou visuelle détectée, sans erreur d'exécution, avec une indépendance de fuseau démontrée. Les réserves R-01 et R-02 sont levées techniquement sous les limites énoncées ; R-03 et R-04 relèvent de l'arbitrage du Validator. Toutes les réserves documentaires (D-01 à D-09) sont **non bloquantes**.
 
 **Portée et limites de cette décision :**
 - La décision du Validator est **`GO WITH RESERVES`** et ne doit **pas** être transformée en `GO`.
-- Elle couvre **le Lot A uniquement** (S1-T01 à S1-T03).
+- Elle concerne **uniquement le Lot A (S1-T01 à S1-T03) et le commit audité `9e3816aa21c329dbfbf5ce377c236ce467aa498e`**.
 - Elle n'autorise **ni** l'intégration à `main`, **ni** le Lot B, **ni** aucun autre lot ou tâche du Sprint 1, **ni** déploiement, **ni** fusion, **ni** tag.
 - Les réserves D-01 à D-09 restent **ouvertes** ; elles ne sont pas corrigées par la présente consignation.
 - Les arbitrages **R-03 et R-04 restent en attente** de décision du Validator.
@@ -160,4 +162,4 @@ La transition complète `BEFORE → AT → AFTER` n'a été observée qu'avec un
 
 ---
 
-*Identifiant documentaire : S1-AUDIT-LOTA-20261223-001 — consignation du rapport d'audit indépendant du Lot A et de la décision du Validator `GO WITH RESERVES` sur `dev_sprint_1` au commit audité `9e3816aa21c329dbfbf5ce377c236ce467aa498e`.*
+*Identifiant documentaire : S1-AUDIT-LOTA-20261223-002 — consignation locale du rapport d'audit indépendant du Lot A et de la décision du Validator `GO WITH RESERVES`, pour le commit audité `9e3816aa21c329dbfbf5ce377c236ce467aa498e` sur la branche `dev_sprint_1`.*
