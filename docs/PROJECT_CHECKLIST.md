@@ -1,7 +1,7 @@
 # Countdown2027 — checklist projet
 
 **Identifiant documentaire :** CHK-20261222-001
-**Version :** 1.2 — archivage documentaire D-08 du 23 décembre 2026
+**Version :** 1.3 — correction fonctionnelle ciblée R-03 du 24 décembre 2026
 **Date de création :** 22 décembre 2026
 **Document de référence :** Cahier des charges général et protocole d’exécution v1.0
 
@@ -39,9 +39,9 @@
 | HEAD courant de référence | `16cef6005b8c1c0c35208db29c7c2ce3cd9825c4` avant le commit de régularisation ; voir l’historique Git pour le HEAD courant |
 | Dernier SHA distant vérifié avant régularisation | `16cef6005b8c1c0c35208db29c7c2ce3cd9825c4` (`origin/dev_sprint_1`) |
 | Dernière tâche exécutée et auditée | S1-T01 à S1-T03 — Lot A, `GO WITH RESERVES` |
-| Tâche en cours | Archivage pérenne des preuves D-08 réalisé sous `docs/evidence/lot-a/` ; vérification indépendante en attente ; aucune modification fonctionnelle |
-| Prochaine action | Vérification indépendante de l’archive et des corrections documentaires puis décision du Validator ; aucune action fonctionnelle autorisée |
-| Tâches non autorisées | S1-T04 à S1-T10, Lot B/C/D, fusion vers `main`, tag, déploiement |
+| Tâche en cours | Correction fonctionnelle ciblée R-03 livrée sur `dev_sprint_1` (états `BEFORE`/`AT`/`AFTER` et tests à horloge simulée) ; audit indépendant en attente ; R-03 non clôturée ; D-08 non clôturée |
+| Prochaine action | Audit indépendant de la correction R-03 et vérification de l’archive D-08, puis décision du Validator ; aucune autre action fonctionnelle autorisée |
+| Tâches non autorisées | S1-T04 à S1-T10 (hors correction ciblée R-03), Lot B/C/D, fusion vers `main`, tag, déploiement |
 | État Netlify | Aucun Deploy Preview demandé, vérifié ou autorisé dans cette opération |
 
 ## Suivi historique de l’opération documentaire initiale (22 décembre 2026)
@@ -84,13 +84,13 @@ Statuts : **corrigée** = correction documentaire réalisée, vérification ind�
 
 ## Reprise
 
-- **Dernière opération effectuée :** archivage pérenne D-08 de 21 fichiers dans `docs/evidence/lot-a/` (17 artefacts originaux de l’Auditor, 4 reproductions indépendantes du Builder), avec SHA-256 source/archive identiques ; aucune modification de code, d’asset, de configuration, de test applicatif ou de `main` ; D-08 non clôturée.
-- **Dernière opération confirmée :** audit indépendant du Lot A au commit `9e3816aa21c329dbfbf5ce377c236ce467aa498e` (`GO WITH RESERVES`, Lot A uniquement) ; réconciliation documentaire `16cef6005b8c1c0c35208db29c7c2ce3cd9825c4` ; audit documentaire de la régularisation `072b96cb3482d2272c186e6d32f219ed9ad764a6` ajouté sans altération.
-- **Prochaine action précise :** vérification indépendante de l’archive D-08 et des corrections documentaires, puis décision du Validator ; aucun merge vers `main`, aucun Lot B, aucune tâche S1-T04 à S1-T10.
-- **Difficultés connues :** preuves originales du Builder toujours introuvables (D-08 non clôturée, vérification de l’archive en attente) ; mise en conformité fonctionnelle R-03 et mise en œuvre visible R-04 en attente d’un lot autorisé ; Netlify non vérifié.
+- **Dernière opération effectuée :** correction fonctionnelle ciblée R-03 sur `dev_sprint_1` : `AT` maintenu pendant 60 secondes à partir de l’instant cible réel, passage à `AFTER` à l’expiration, maintien de `AFTER` pour l’événement concerné, aucune simulation d’`AT` lors d’une ouverture tardive ni lors d’une reprise après expiration ; tests automatisés à horloge simulée ajoutés ; R-03 non clôturée, S1-T04 non terminée ni validée, D-08 non clôturée.
+- **Dernière opération confirmée :** audit indépendant du Lot A au commit `9e3816aa21c329dbfbf5ce377c236ce467aa498e` (`GO WITH RESERVES`, Lot A uniquement) ; réconciliation documentaire `16cef6005b8c1c0c35208db29c7c2ce3cd9825c4` ; audit documentaire de la régularisation `072b96cb3482d2272c186e6d32f219ed9ad764a6` ajouté sans altération ; archivage D-08 de 21 fichiers disponibles sous `docs/evidence/lot-a/` (D-08 non clôturée).
+- **Prochaine action précise :** audit indépendant de la correction R-03 et vérification de l’archive D-08, puis décision du Validator ; aucun merge vers `main`, aucun Lot B, aucune tâche S1-T04 à S1-T10.
+- **Difficultés connues :** preuves originales du Builder toujours introuvables (D-08 non clôturée, vérification de l’archive en attente) ; correction R-03 livrée mais non auditée et réserve R-03 non clôturée ; mise en œuvre visible R-04 en attente d’un lot autorisé ; Netlify non vérifié.
 - **Fichiers de référence :** `docs/PROJECT_GOVERNANCE.md`, `docs/DECISION_REGISTER.md`, `docs/PHASE2_BACKLOG.md`, `docs/evidence/EVIDENCE_INDEX.md`, `docs/evidence/lot-a/README.md`, `docs/sprints/sprint_1/README.md`, `docs/sprints/sprint_1/TASKS.md`, `docs/sprints/sprint_1/LOT_A_REPORT.md`, `docs/sprint_reports/AUDIT_INDEPENDANT_LOT_A_2026-12-23.md`, `docs/sprint_reports/AUDIT_REGULARISATION_LOTA_2026-12-23.md`.
 - **Consigne indispensable :** ne pas fusionner vers `main`, ne pas pousser vers `origin/main`, ne pas déployer, ne pas démarrer S1-T04 à S1-T10 ni le Lot B, ne pas modifier le code ou les assets sans autorisation distincte.
 
 ---
 
-*Identifiant documentaire : CHK-20261222-001 — version 1.2 du 23 décembre 2026 ; archivage documentaire D-08 réalisé, réserve non clôturée par le Builder.*
+*Identifiant documentaire : CHK-20261222-001 — version 1.3 du 24 décembre 2026 ; correction fonctionnelle ciblée R-03 livrée sans clôture de réserve par le Builder.*

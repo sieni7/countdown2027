@@ -20,11 +20,11 @@
   let pointerY = 0;
   let lastAnnounced = 0;
   let framePending = false;
-  let pendingTarget = null;
-  let celebrationHandledFor = null;
   const chapterNames = ['Minuit', 'La ville', 'L’instant', '2027'];
   const REFERENCE_TIME_ZONE = 'Africa/Abidjan';
   const CELEBRATION_DURATION_MS = 60 * 1000;
+  const FIRST_EVENT_YEAR = 2027;
+  const openedAt = new Date();
 
   function clamp(value, low, high) { return Math.max(low, Math.min(high, value)); }
 
@@ -46,13 +46,16 @@
   }
 
   function getTimeState(now = new Date()) {
-    const year = referenceYear(now);
+    const year = Math.max(referenceYear(now), FIRST_EVENT_YEAR);
     const eventTarget = targetForYear(year);
     const nextTarget = targetForYear(year + 1);
     const celebrationEnd = new Date(eventTarget.getTime() + CELEBRATION_DURATION_MS);
     if (now < eventTarget) return { state: 'BEFORE', eventTarget, nextTarget, effectiveTarget: eventTarget, celebrationEnd };
-    if (now < celebrationEnd) return { state: 'AFTER', eventTarget, nextTarget, effectiveTarget: null, celebrationEnd };
-    return { state: 'BEFORE', eventTarget, nextTarget, effectiveTarget: nextTarget, celebrationEnd };
+    if (now < celebrationEnd) {
+      const witnessedTarget = openedAt.getTime() <= eventTarget.getTime();
+      return { state: witnessedTarget ? 'AT' : 'AFTER', eventTarget, nextTarget, effectiveTarget: null, celebrationEnd };
+    }
+    return { state: 'AFTER', eventTarget, nextTarget, effectiveTarget: null, celebrationEnd };
   }
 
   function formatTargetYear(target) {
@@ -62,19 +65,11 @@
   function setCountdown() {
     const now = new Date();
     const temporal = getTimeState(now);
-    const eventKey = temporal.eventTarget.getTime();
     let secondsLeft = 0;
+    document.documentElement.dataset.countdownState = temporal.state;
     if (temporal.state === 'BEFORE') {
-      pendingTarget = temporal.effectiveTarget;
-      document.documentElement.dataset.countdownState = 'BEFORE';
       secondsLeft = Math.max(0, Math.floor((temporal.effectiveTarget.getTime() - now.getTime()) / 1000));
     } else {
-      if (pendingTarget && pendingTarget.getTime() === eventKey && celebrationHandledFor !== eventKey) {
-        celebrationHandledFor = eventKey;
-        document.documentElement.dataset.countdownState = 'AT';
-      } else {
-        document.documentElement.dataset.countdownState = 'AFTER';
-      }
       secondsLeft = Math.max(0, Math.floor((now.getTime() - temporal.eventTarget.getTime()) / 1000));
     }
     const days = Math.floor(secondsLeft / 86400); secondsLeft %= 86400;
@@ -84,10 +79,11 @@
     document.getElementById('hours').textContent = String(hours).padStart(2, '0');
     document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
     document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
-    const displayedYear = temporal.state === 'AFTER' ? formatTargetYear(temporal.eventTarget) : formatTargetYear(temporal.effectiveTarget);
+    const celebration = temporal.state === 'AT' || temporal.state === 'AFTER';
+    const displayedYear = formatTargetYear(celebration ? temporal.eventTarget : temporal.effectiveTarget);
     const countdownNote = document.getElementById('countdown-note');
     const countdown = document.getElementById('countdown');
-    if (temporal.state === 'AFTER') {
+    if (celebration) {
       countdownNote.textContent = `${displayedYear} est là — très belle année à vous. · Africa/Abidjan`;
       countdown.setAttribute('aria-label', `Bonne année ${displayedYear} ! Heure de référence Africa/Abidjan`);
     } else {
