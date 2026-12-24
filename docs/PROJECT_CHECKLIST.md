@@ -84,7 +84,7 @@ Statuts : **corrigée** = correction documentaire réalisée, vérification ind�
 
 ## Reprise
 
-- **Dernière opération effectuée :** S1-T06 — fonctionnement dégradé sans JavaScript (premier chapitre lisible, compteur/commandes masqués, message de repli honnête) et tests statiques ; Sprint 1 global non validé, réserves non clôturées.
+- **Dernière opération effectuée :** S1-T07 — identité technique et métadonnées (favicon SVG, icône Apple, carte sociale PNG, URL canonique, Open Graph, Twitter Card, `robots.txt`, `sitemap.xml`) et tests associés ; aucun déploiement déclenché ; Sprint 1 global non validé, réserves non clôturées.
 - **Dernière opération confirmée :** audit indépendant du Lot A au commit `9e3816aa21c329dbfbf5ce377c236ce467aa498e` (`GO WITH RESERVES`, Lot A uniquement) ; réconciliation documentaire `16cef6005b8c1c0c35208db29c7c2ce3cd9825c4` ; audit documentaire de la régularisation `072b96cb3482d2272c186e6d32f219ed9ad764a6` ajouté sans altération ; archivage D-08 de 21 fichiers disponibles sous `docs/evidence/lot-a/` (D-08 non clôturée).
 - **Prochaine action précise :** audit indépendant de la correction R-03 et vérification de l’archive D-08, puis décision du Validator ; aucun merge vers `main`, aucun Lot B, aucune tâche S1-T04 à S1-T10.
 - **Difficultés connues :** preuves originales du Builder toujours introuvables (D-08 non clôturée, vérification de l’archive en attente) ; correction R-03 livrée mais non auditée et réserve R-03 non clôturée ; mise en œuvre visible R-04 en attente d’un lot autorisé ; Netlify non vérifié.
