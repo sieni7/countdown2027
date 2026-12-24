@@ -43,6 +43,7 @@ function makeElement(id) {
     removeAttribute(name) { delete this.attributes[name]; },
     addEventListener() {},
     querySelector(selector) { return this._children && this._children[selector]; },
+    querySelectorAll() { return []; },
   };
 }
 

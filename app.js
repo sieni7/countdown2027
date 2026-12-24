@@ -34,6 +34,24 @@
     return clamp(window.scrollY / maximum, 0, 1);
   }
 
+  function loadSceneAssets(index) {
+    const scene = scenes[index];
+    if (!scene || scene.dataset.assetsLoaded === 'true') return;
+    if (typeof scene.querySelectorAll === 'function') {
+      scene.querySelectorAll('source[data-srcset]').forEach(source => {
+        source.srcset = source.dataset.srcset;
+        source.removeAttribute('data-srcset');
+      });
+      scene.querySelectorAll('img[data-src]').forEach(image => {
+        image.src = image.dataset.src;
+        image.removeAttribute('data-src');
+        image.removeAttribute('loading');
+        if (typeof image.decode === 'function') image.decode().catch(() => {});
+      });
+    }
+    scene.dataset.assetsLoaded = 'true';
+  }
+
   function referenceYear(now) {
     const parts = new Intl.DateTimeFormat('en', { timeZone: REFERENCE_TIME_ZONE, year: 'numeric' }).formatToParts(now);
     return Number(parts.find(part => part.type === 'year').value);
@@ -109,6 +127,10 @@
     const outgoing = Math.min(scenes.length - 2, Math.floor(scaled));
     const transition = clamp(scaled - outgoing, 0, 1);
     const activeIndex = Math.min(scenes.length - 1, Math.round(scaled));
+    loadSceneAssets(outgoing);
+    if (transition > 0) loadSceneAssets(outgoing + 1);
+    loadSceneAssets(activeIndex);
+    if (displayedProgress > 0) loadSceneAssets(Math.min(scenes.length - 1, activeIndex + 1));
     const width = window.innerWidth;
     const height = window.innerHeight;
     const px = screenshotMode || reduceMotion ? 0 : pointerX;
@@ -191,9 +213,4 @@
     desiredProgress = measureScroll(); displayedProgress = desiredProgress;
   }
   paint();
-  window.addEventListener('load', () => {
-    document.querySelectorAll('.scene:not(.is-active) img').forEach(image => {
-      if (typeof image.decode === 'function') image.decode().catch(() => {});
-    });
-  }, { once: true });
 })();
