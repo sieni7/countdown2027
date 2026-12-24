@@ -54,7 +54,7 @@ test('S1-T08 : la première scène est prioritaire et non différée', () => {
 });
 
 test('S1-T08 : les scènes inactives sont chargées de façon différée', () => {
-  const inactiveScenes = [...html.matchAll(/<section class="scene" data-scene="[1-3]"[\s\S]*?<\/section>/g)].map(match => match[0]);
+  const inactiveScenes = [...html.matchAll(/<section class="scene"[^>]*data-scene="[1-3]"[^>]*>[\s\S]*?<\/section>/g)].map(match => match[0]);
   assert.equal(inactiveScenes.length, 3);
   for (const scene of inactiveScenes) {
     const images = scene.match(/<img\b[^>]*>/g) || [];

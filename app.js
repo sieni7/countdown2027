@@ -19,6 +19,7 @@
   let pointerX = 0;
   let pointerY = 0;
   let lastAnnounced = 0;
+  let lastSyncedChapter = null;
   let framePending = false;
   const chapterNames = ['Minuit', 'La ville', 'L’instant', '2027'];
   const REFERENCE_TIME_ZONE = 'Africa/Abidjan';
@@ -110,6 +111,29 @@
     }
   }
 
+  function chapterIndexFromHash(hash) {
+    const id = String(hash || '').replace(/^#/, '');
+    if (!id) return -1;
+    try { return scenes.findIndex(scene => scene.id === decodeURIComponent(id)); }
+    catch (_) { return -1; }
+  }
+
+  function chapterHash(index) {
+    return `#${scenes[index]?.id || `chapitre-${index + 1}`}`;
+  }
+
+  function syncChapterUrl(index) {
+    if (fixedProgress !== null || screenshotMode || index === lastSyncedChapter) return;
+    lastSyncedChapter = index;
+    const hash = chapterHash(index);
+    if (location.hash === hash) return;
+    if (window.history && typeof window.history.replaceState === 'function') {
+      window.history.replaceState(null, '', hash);
+    } else if (typeof location.hash === 'string') {
+      location.hash = hash;
+    }
+  }
+
   function scrollToChapter(index) {
     const chapter = clamp(index, 0, scenes.length - 1);
     if (fixedProgress !== null) return;
@@ -131,6 +155,7 @@
     if (transition > 0) loadSceneAssets(outgoing + 1);
     loadSceneAssets(activeIndex);
     if (displayedProgress > 0) loadSceneAssets(Math.min(scenes.length - 1, activeIndex + 1));
+    syncChapterUrl(activeIndex);
     const width = window.innerWidth;
     const height = window.innerHeight;
     const px = screenshotMode || reduceMotion ? 0 : pointerX;
@@ -190,6 +215,13 @@
 
   window.addEventListener('scroll', requestPaint, { passive: true });
   window.addEventListener('resize', requestPaint, { passive: true });
+  window.addEventListener('hashchange', () => {
+    if (fixedProgress !== null) return;
+    const index = chapterIndexFromHash(location.hash);
+    if (index < 0) return;
+    lastSyncedChapter = index;
+    scrollToChapter(index);
+  });
   window.addEventListener('pointermove', event => {
     if (!window.matchMedia('(pointer: fine)').matches || reduceMotion || screenshotMode) return;
     pointerX = clamp((event.clientX / window.innerWidth - .5) * 2, -1, 1);
@@ -206,9 +238,18 @@
 
   setCountdown();
   window.setInterval(setCountdown, 1000);
+  const initialHashChapter = fixedProgress === null ? chapterIndexFromHash(location.hash) : -1;
   if (fixedProgress !== null) {
     // A fixed query progress is for reproducible visual review; allow the document to stay at its natural top.
     window.scrollTo(0, 0);
+  } else if (initialHashChapter >= 0) {
+    const initialProgress = initialHashChapter / (scenes.length - 1);
+    const maximum = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    try { window.scrollTo({ top: maximum * initialProgress, left: 0, behavior: 'instant' }); }
+    catch (_) { window.scrollTo(0, maximum * initialProgress); }
+    desiredProgress = initialProgress;
+    displayedProgress = initialProgress;
+    lastSyncedChapter = initialHashChapter;
   } else {
     desiredProgress = measureScroll(); displayedProgress = desiredProgress;
   }

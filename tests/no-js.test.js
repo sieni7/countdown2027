@@ -11,7 +11,7 @@ const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 const css = fs.readFileSync(path.join(ROOT, 'styles.css'), 'utf8');
 
 test('S1-T06 : le premier chapitre reste visible sans script', () => {
-  assert.match(html, /<section class="scene is-active" data-scene="0"[\s\S]*?<h1 id="cover-title"/);
+  assert.match(html, /<section class="scene is-active"[^>]*data-scene="0"[^>]*>[\s\S]*?<h1 id="cover-title"/);
   assert.match(css, /\.scene\.is-active\s*\{\s*opacity:\s*1;\s*visibility:\s*visible;\s*\}/);
 });
 
