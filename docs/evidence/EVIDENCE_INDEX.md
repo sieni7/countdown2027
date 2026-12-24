@@ -106,7 +106,7 @@ Cette section complète l’inventaire sans modifier l’archive Lot A ci-dessus
 | Dossier d’audit final consolidé | Dossier remis à l’Auditor/Validator | `docs/sprint_reports/DOSSIER_AUDIT_FINAL_SPRINT_1_2026-12-24.md` | Audit final |
 | Matrice et limites des tests | Commandes reproductibles, couverture et limites | `docs/TESTING.md` | S1-T10 |
 | Tests automatisés | 8 fichiers Node (`node --test`) | `tests/*.test.js`, `package.json` | S1-T04 à S1-T10 |
-| Commits d’exécution | `2d54ac8`, `e363394`, `97b6389`, `1390199`, `0a9952e`, `b44d22c`, `4b01d69`, commit S1-T10 | Historique Git de `dev_sprint_1` | Traçabilité |
+| Commits d’exécution | `2d54ac8`, `e363394`, `97b6389`, `1390199`, `0a9952e`, `b44d22c`, `4b01d69`, S1-T10 `0fd64b01386bafdd7048ec5051e7a1c15cbef404` | Historique Git de `dev_sprint_1` | Traçabilité |
 | Rapport d’audit D-08 | Rapport de l’Auditor présent dans la copie de travail, non suivi et non modifié par le Builder | `docs/sprint_reports/AUDIT_ARCHIVAGE_D08_2026-12-23.md` | D-08 — non clôturée |
 
 Les preuves de cette section documentent l’exécution et les contrôles du Builder ; elles ne constituent ni un audit indépendant, ni une clôture de D-08, ni une validation du Sprint 1.

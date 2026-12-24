@@ -1,7 +1,7 @@
 # Countdown2027 — checklist projet
 
 **Identifiant documentaire :** CHK-20261222-001
-**Version :** 1.4 — exécution du Sprint 1 (S1-T04 à S1-T10) du 24 décembre 2026
+**Version :** 1.5 — exécution du Sprint 1 (S1-T04 à S1-T10), dossier d’audit final et état avant merge du 24 décembre 2026
 **Date de création :** 22 décembre 2026
 **Document de référence :** Cahier des charges général et protocole d’exécution v1.0
 
@@ -19,7 +19,7 @@
 | **Commit audité du Lot A** | `9e3816aa21c329dbfbf5ce377c236ce467aa498e` |
 | Commit de consignation du rapport d’audit | `440e1a0602445eec551ee6dd53541470c7546a2d` |
 | **Commit de réconciliation documentaire** | `16cef6005b8c1c0c35208db29c7c2ce3cd9825c4` |
-| Base de l’exécution S1-T04 à S1-T10 | `2d54ac8ac87f907334dd8006ae9e06ea9002299f` (correction R-03) puis commits `e363394`, `97b6389`, `1390199`, `0a9952e`, `b44d22c`, `4b01d69` ; commit S1-T10 : voir historique Git (`docs/sprints/sprint_1/SPRINT_REPORT.md`) |
+| Base de l’exécution S1-T04 à S1-T10 | `2d54ac8ac87f907334dd8006ae9e06ea9002299f` (correction R-03) puis commits `e363394`, `97b6389`, `1390199`, `0a9952e`, `b44d22c`, `4b01d69`, `0fd64b01386bafdd7048ec5051e7a1c15cbef404` (S1-T10) |
 | Dernier déploiement de production | Non vérifié et non déclenché dans cette opération |
 | Fuseau de référence | `Africa/Abidjan` (UTC+00:00) |
 | Formulation officielle du fuseau (R-04) | « Heure de référence : Abidjan (Africa/Abidjan, UTC+00:00). » |
@@ -36,7 +36,7 @@
 | Commit d’implémentation Lot A | `e5a995359891fd73dfed5c73ebaf6a47f90c5961` |
 | Commit audité Lot A | `9e3816aa21c329dbfbf5ce377c236ce467aa498e` |
 | Commit de réconciliation documentaire | `16cef6005b8c1c0c35208db29c7c2ce3cd9825c4` |
-| Dernier commit de tâche poussé avant S1-T10 | `4b01d6952e3224384b7058d527374813cbe2bd56` (`origin/dev_sprint_1`) |
+| Dernier commit de tâche poussé (S1-T10) | `0fd64b01386bafdd7048ec5051e7a1c15cbef404` (`origin/dev_sprint_1`) |
 | Dernière tâche exécutée et auditée | S1-T01 à S1-T03 — Lot A, `GO WITH RESERVES` uniquement |
 | Tâches exécutées, audit en attente | S1-T04 (R-03 + R-04), S1-T05, S1-T06, S1-T07, S1-T08, S1-T09, S1-T10 |
 | Prochaine action | Audit indépendant consolidé du Sprint 1 et décision du Validator ; conformément à l’ordre de mission global, le merge de fin de sprint vers `main` est réalisé après contrôles sans valoir validation fonctionnelle ; Phase 2 non démarrée |
@@ -83,13 +83,13 @@ Statuts : **corrigée** = correction documentaire réalisée, vérification ind�
 
 ## Reprise
 
-- **Dernière opération effectuée :** S1-T10 — configuration de test `package.json`, tests responsive, documentation `docs/TESTING.md`, rapport de sprint et journal de résultats ; S1-T01 à S1-T10 exécutées sur `dev_sprint_1` ; audit indépendant et décision du Validator en attente ; aucune réserve clôturée.
+- **Dernière opération effectuée :** S1-T10 (`0fd64b01386bafdd7048ec5051e7a1c15cbef404`) — configuration de test `package.json`, tests responsive, documentation `docs/TESTING.md`, rapport de sprint, journal de résultats et dossier consolidé `docs/sprint_reports/DOSSIER_AUDIT_FINAL_SPRINT_1_2026-12-24.md` ; S1-T01 à S1-T10 exécutées sur `dev_sprint_1` ; audit indépendant et décision du Validator en attente ; aucune réserve clôturée.
 - **Dernière opération confirmée :** audit indépendant du Lot A au commit `9e3816aa21c329dbfbf5ce377c236ce467aa498e` (`GO WITH RESERVES`, Lot A uniquement) ; réconciliation documentaire `16cef6005b8c1c0c35208db29c7c2ce3cd9825c4` ; régularisation documentaire `072b96cb3482d2272c186e6d32f219ed9ad764a6` ; archivage D-08 de 21 fichiers disponibles sous `docs/evidence/lot-a/` (D-08 non clôturée).
-- **Prochaine action précise :** contrôles consolidés et rapport de sprint, puis merge de fin de Sprint 1 dans `main` et push `main` conformément à l’ordre de mission global ; audit indépendant final et décision du Validator restent requis avant toute clôture de sprint ou ouverture de la Phase 2.
-- **Difficultés connues :** confirmation réelle du 1er janvier 2027 non encore possible (R-01) ; vérification réelle d’onglet suspendu et de lecteur d’écran non automatisée dans cette suite (R-02) ; preuves originales du Builder introuvables (D-08 non clôturée) ; Lighthouse et déploiement Netlify non exécutés/vérifiés ; Phase 2 bloquée sans GO Phase 1 et sans découpage de sprint autorisé.
-- **Fichiers de référence :** `docs/PROJECT_GOVERNANCE.md`, `docs/DECISION_REGISTER.md`, `docs/PHASE2_BACKLOG.md`, `docs/TESTING.md`, `docs/evidence/EVIDENCE_INDEX.md`, `docs/evidence/lot-a/README.md`, `docs/evidence/SPRINT_1_TEST_RESULTS_2026-12-24.txt`, `docs/sprints/sprint_1/README.md`, `docs/sprints/sprint_1/TASKS.md`, `docs/sprints/sprint_1/LOT_A_REPORT.md`, `docs/sprints/sprint_1/SPRINT_REPORT.md`, `docs/sprint_reports/AUDIT_INDEPENDANT_LOT_A_2026-12-23.md`, `docs/sprint_reports/AUDIT_REGULARISATION_LOTA_2026-12-23.md`.
+- **Prochaine action précise :** merge de fin de Sprint 1 dans `main` (`--no-ff`) et push `main` conformément à l’ordre de mission global, après contrôles consolidés et rapport de sprint ; audit indépendant final du dossier consolidé et décision du Validator restent requis avant toute clôture de sprint ou ouverture de la Phase 2.
+- **Difficultés connues :** confirmation réelle du 1er janvier 2027 non encore possible (R-01) ; vérification réelle d’onglet suspendu et de lecteur d’écran non automatisée dans cette suite (R-02) ; preuves originales du Builder introuvables (D-08 non clôturée) ; Lighthouse et déploiement Netlify non exécutés/vérifiés — le site publié interrogé le 24 décembre 2026 montre encore une version antérieure au Sprint 1 (DOC-20261222-001 ouverte) ; Phase 2 bloquée sans GO Phase 1 et sans découpage de sprint autorisé.
+- **Fichiers de référence :** `docs/PROJECT_GOVERNANCE.md`, `docs/DECISION_REGISTER.md`, `docs/PHASE2_BACKLOG.md`, `docs/TESTING.md`, `docs/evidence/EVIDENCE_INDEX.md`, `docs/evidence/lot-a/README.md`, `docs/evidence/SPRINT_1_TEST_RESULTS_2026-12-24.txt`, `docs/sprints/sprint_1/README.md`, `docs/sprints/sprint_1/TASKS.md`, `docs/sprints/sprint_1/LOT_A_REPORT.md`, `docs/sprints/sprint_1/SPRINT_REPORT.md`, `docs/sprint_reports/AUDIT_INDEPENDANT_LOT_A_2026-12-23.md`, `docs/sprint_reports/AUDIT_REGULARISATION_LOTA_2026-12-23.md`, `docs/sprint_reports/AUDIT_ARCHIVAGE_D08_2026-12-23.md` (non suivi, préservé), `docs/sprint_reports/DOSSIER_AUDIT_FINAL_SPRINT_1_2026-12-24.md`.
 - **Consigne indispensable :** préserver les décisions R-03/R-04 et toutes les réserves ouvertes ; ne clôturer aucune réserve sans audit/Validator ; ne pas démarrer la Phase 2 sans GO formel de la Phase 1 ; ne jamais utiliser de force push ni réécrire l’historique.
 
 ---
 
-*Identifiant documentaire : CHK-20261222-001 — version 1.4 du 24 décembre 2026 ; exécution S1-T04 à S1-T10 consignée sans clôture de réserve ni validation du Sprint 1 par le Builder.*
+*Identifiant documentaire : CHK-20261222-001 — version 1.5 du 24 décembre 2026 ; exécution S1-T04 à S1-T10 et dossier d’audit final consignés sans clôture de réserve ni validation du Sprint 1 par le Builder.*

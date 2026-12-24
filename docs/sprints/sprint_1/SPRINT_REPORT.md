@@ -26,7 +26,7 @@
 | S1-T07 | 24 décembre 2026 | `0a9952e1454505a5a5b34672540ad84267e9ad5a` | Favicon SVG, icône Apple, carte sociale, Open Graph/Twitter, canonique, `robots.txt`, `sitemap.xml` |
 | S1-T08 | 24 décembre 2026 | `b44d22cf80506a1ceb2df11a50a47ae85aa4b1fb` | Scène 1 prioritaire ; scènes 2–4 différées ; polices `display=swap` ; fallback `vh`/`svh` ; cache documenté |
 | S1-T09 | 24 décembre 2026 | `4b01d6952e3224384b7058d527374813cbe2bd56` | Accès direct `#chapitre-1..4`, URL synchronisée, `hashchange`, `aria-current`, annonce live, inertie, mouvement réduit |
-| S1-T10 | 24 décembre 2026 | `test(sprint-1): add reproducible delivery checks and documentation` (SHA exact en checklist et dossier final) | `package.json`, tests responsive, `docs/TESTING.md`, README, rapport, journal de résultats et dossier d’audit |
+| S1-T10 | 24 décembre 2026 | `0fd64b01386bafdd7048ec5051e7a1c15cbef404` — `test(sprint-1): add reproducible delivery checks and documentation` | `package.json`, tests responsive, `docs/TESTING.md`, README, rapport, journal de résultats et dossier d’audit |
 
 Commits documentaires antérieurs conservés : `a6ef29f` (rapport Lot A), `df88425` (checklist), `9e3816a` (gouvernance push vérifié, commit audité), `440e1a0` / `16cef60` (consignation et réconciliation du rapport d’audit), `072b96c` (régularisation D-01 à D-09 et R-03/R-04), `ca6771c` (archivage D-08 de 21 fichiers).
 
@@ -77,8 +77,8 @@ Contrôles complémentaires : `node --check app.js` PASS, `git diff --check` PAS
 
 - Site statique sans backend, sans dépendance npm, sans stockage de secrets.
 - Aucun `netlify.toml`, `_headers` ou Service Worker ajouté ; le cache HTTP par défaut de Netlify est documenté sans règle inventée.
-- Aucun Deploy Preview ni déploiement déclenché ou vérifié dans cette opération ; l’état du site publié n’est pas confirmé par le Builder. Réserve **DOC-20261222-001** ouverte.
-- Les métadonnées pointent vers `https://countdown2k27.netlify.app/` ; la cohérence avec le site publié reste à vérifier par l’Auditor/Validator.
+- Aucun Deploy Preview ni déploiement déclenché dans cette opération. Une lecture publique en lecture seule du site le 24 décembre 2026 montre encore la version antérieure au Sprint 1 (sans métadonnées S1-T07, avec « heure locale », compteur initial `000/00/00/00`, boutons de chapitres sans ancres et sans `<noscript>`) : **le site publié n’est pas aligné sur le code fusionné**. Réserve **DOC-20261222-001** ouverte.
+- Les métadonnées pointent vers `https://countdown2k27.netlify.app/` ; la cohérence après un futur déploiement reste à vérifier par l’Auditor/Validator.
 
 ## 6. Réserves et décisions — aucune clôture par le Builder
 

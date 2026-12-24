@@ -110,7 +110,7 @@ La formulation officielle R-04 « Heure de référence : Abidjan (Africa/Abidjan
 - **Objectif :** rendre les contrôles reproductibles et transmissibles.
 - **Critères :** tests temporels, responsive, accessibilité et non-régression documentés.
 - **Tests :** exécution complète et conservation des résultats.
-- **État :** [x] exécutée par le commit dédié `test(sprint-1): add reproducible delivery checks and documentation` (SHA exact consigné dans `docs/PROJECT_CHECKLIST.md`, `docs/sprints/sprint_1/SPRINT_REPORT.md` et le dossier final) : `package.json` sans dépendance, `tests/responsive.test.js` (4 tests), `docs/TESTING.md`, README de livraison, rapport de sprint, journal `docs/evidence/SPRINT_1_TEST_RESULTS_2026-12-24.txt` ; suite complète 50/50 PASS ; audit indépendant en attente.
+- **État :** [x] exécutée par `0fd64b01386bafdd7048ec5051e7a1c15cbef404` (`test(sprint-1): add reproducible delivery checks and documentation`) : `package.json` sans dépendance, `tests/responsive.test.js` (4 tests), `docs/TESTING.md`, README de livraison, rapport de sprint, journal `docs/evidence/SPRINT_1_TEST_RESULTS_2026-12-24.txt` ; suite complète 50/50 PASS ; audit indépendant en attente.
 
 ## Règle de clôture
 

@@ -102,7 +102,7 @@ L’ordre de mission global du Builder autorise le développement continu, les c
 | S1-T07 | `0a9952e1454505a5a5b34672540ad84267e9ad5a` | `feat(identity): add metadata, favicon and social card` |
 | S1-T08 | `b44d22cf80506a1ceb2df11a50a47ae85aa4b1fb` | `feat(perf): defer inactive scenes and harden loading` |
 | S1-T09 | `4b01d6952e3224384b7058d527374813cbe2bd56` | `feat(navigation): add deep links and synchronized chapter state` |
-| S1-T10 | `test(sprint-1): add reproducible delivery checks and documentation` | SHA exact reporté dans `docs/PROJECT_CHECKLIST.md`, `SPRINT_REPORT.md` et le dossier consolidé après commit |
+| S1-T10 | `0fd64b01386bafdd7048ec5051e7a1c15cbef404` | `test(sprint-1): add reproducible delivery checks and documentation` |
 
 ### 7.2 Réserves et décisions — état au 24 décembre 2026
 
