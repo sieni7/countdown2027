@@ -9,6 +9,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="stylesheet" href="/styles.css" />
     <script src="/app.js" defer></script>
+    <noscript>
+      <style>
+        .countdown, .countdown-note, .site-header, .chapter-nav, .scroll-hint, .scroll-track { display: none !important; }
+        html { scroll-behavior: auto; }
+      </style>
+    </noscript>
   </head>
   <body>
     <a class="skip-link" href="#story-start">Aller au récit</a>
@@ -24,13 +30,16 @@
             <h1 id="cover-title" class="cover-title" aria-label="Happy New Year 2027 !"><span class="cover-words">Happy New Year</span><span class="cover-year"><strong>2027</strong><em> !</em></span></h1>
             <p class="cover-subtitle">Une nuit. Quatre tableaux. L’instant approche.</p>
             <div class="countdown" id="countdown" aria-label="Temps restant jusqu’au 1er janvier 2027, minuit, heure de référence Africa/Abidjan">
-              <div class="count-unit"><span class="count-value" id="days">000</span><span class="count-label">jours</span></div>
-              <div class="count-unit"><span class="count-value" id="hours">00</span><span class="count-label">heures</span></div>
-              <div class="count-unit"><span class="count-value" id="minutes">00</span><span class="count-label">minutes</span></div>
-              <div class="count-unit"><span class="count-value" id="seconds">00</span><span class="count-label">secondes</span></div>
+              <div class="count-unit"><span class="count-value" id="days">---</span><span class="count-label">jours</span></div>
+              <div class="count-unit"><span class="count-value" id="hours">--</span><span class="count-label">heures</span></div>
+              <div class="count-unit"><span class="count-value" id="minutes">--</span><span class="count-label">minutes</span></div>
+              <div class="count-unit"><span class="count-value" id="seconds">--</span><span class="count-label">secondes</span></div>
             </div>
             <p class="countdown-note" id="countdown-note">Jusqu’au 1er janvier 2027 · minuit · Africa/Abidjan</p>
             <p class="timezone-reference">Heure de référence : Abidjan (Africa/Abidjan, UTC+00:00).</p>
+            <noscript>
+              <p class="noscript-message">Le compte à rebours interactif nécessite JavaScript. Rendez-vous le 1er janvier 2027 à minuit, heure de référence Abidjan (Africa/Abidjan, UTC+00:00).</p>
+            </noscript>
           </div>
         </section>
 
