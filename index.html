@@ -6,37 +6,69 @@
     <meta name="theme-color" content="#080b18" />
     <meta name="description" content="Quatre scènes nocturnes, un compte à rebours — Happy New Year 2027 !" />
     <title>Happy New Year 2027 ! — La nuit nous rassemble</title>
+    <link rel="canonical" href="https://countdown2k27.netlify.app/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="application-name" content="Happy New Year 2027" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Happy New Year 2027" />
+    <meta property="og:title" content="Happy New Year 2027 !" />
+    <meta property="og:description" content="Quatre scènes nocturnes, un compte à rebours — Happy New Year 2027 !" />
+    <meta property="og:url" content="https://countdown2k27.netlify.app/" />
+    <meta property="og:image" content="https://countdown2k27.netlify.app/assets/social-card.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Happy New Year 2027 ! — nuit indigo, or et lumière de célébration" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Happy New Year 2027 !" />
+    <meta name="twitter:description" content="Quatre scènes nocturnes, un compte à rebours — Happy New Year 2027 !" />
+    <meta name="twitter:image" content="https://countdown2k27.netlify.app/assets/social-card.png" />
+    <meta name="twitter:image:alt" content="Happy New Year 2027 ! — nuit indigo, or et lumière de célébration" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" />
     <link rel="stylesheet" href="/styles.css" />
     <script src="/app.js" defer></script>
+    <noscript>
+      <style>
+        .countdown, .countdown-note, .site-header, .chapter-nav, .scroll-hint, .scroll-track { display: none !important; }
+        html { scroll-behavior: auto; }
+      </style>
+    </noscript>
   </head>
   <body>
     <a class="skip-link" href="#story-start">Aller au récit</a>
-    <main class="experience" id="story-start">
+    <main class="experience" id="story-start" tabindex="-1">
       <div class="stage" id="stage" aria-label="Récit visuel du Nouvel An 2027">
         <div class="stage-vignette" aria-hidden="true"></div>
-        <section class="scene is-active" data-scene="0" aria-labelledby="cover-title">
-          <picture class="plane plane-far" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-1-far-mobile.svg" /><img src="/assets/scenes/scene-1-far.svg" alt="" /></picture>
-          <picture class="plane plane-mid" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-1-mid-mobile.svg" /><img src="/assets/scenes/scene-1-mid.svg" alt="" /></picture>
-          <picture class="plane plane-near" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-1-near-mobile.svg" /><img src="/assets/scenes/scene-1-near.svg" alt="" /></picture>
+        <section class="scene is-active" id="chapitre-1" data-scene="0" aria-labelledby="cover-title">
+          <picture class="plane plane-far" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-1-far-mobile.svg" /><img src="/assets/scenes/scene-1-far.svg" alt="" decoding="async" fetchpriority="high" /></picture>
+          <picture class="plane plane-mid" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-1-mid-mobile.svg" /><img src="/assets/scenes/scene-1-mid.svg" alt="" decoding="async" fetchpriority="high" /></picture>
+          <picture class="plane plane-near" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-1-near-mobile.svg" /><img src="/assets/scenes/scene-1-near.svg" alt="" decoding="async" fetchpriority="high" /></picture>
           <div class="scene-copy copy-cover">
             <p class="eyebrow"><span class="eyebrow-line"></span> Le compte à rebours a commencé</p>
-            <h1 id="cover-title" aria-label="Happy New Year 2027 !"><span class="cover-words">Happy New Year</span><span class="cover-year"><strong>2027</strong><em> !</em></span></h1>
+            <h1 id="cover-title" class="cover-title" aria-label="Happy New Year 2027 !"><span class="cover-words">Happy New Year</span><span class="cover-year"><strong>2027</strong><em> !</em></span></h1>
             <p class="cover-subtitle">Une nuit. Quatre tableaux. L’instant approche.</p>
-            <div class="countdown" id="countdown" aria-label="Temps restant jusqu’au 1er janvier 2027, minuit, heure locale">
-              <div class="count-unit"><span class="count-value" id="days">000</span><span class="count-label">jours</span></div>
-              <div class="count-unit"><span class="count-value" id="hours">00</span><span class="count-label">heures</span></div>
-              <div class="count-unit"><span class="count-value" id="minutes">00</span><span class="count-label">minutes</span></div>
-              <div class="count-unit"><span class="count-value" id="seconds">00</span><span class="count-label">secondes</span></div>
+            <div class="countdown" id="countdown" aria-label="Temps restant jusqu’au 1er janvier 2027, minuit, heure de référence Africa/Abidjan">
+              <div class="count-unit"><span class="count-value" id="days">---</span><span class="count-label">jours</span></div>
+              <div class="count-unit"><span class="count-value" id="hours">--</span><span class="count-label">heures</span></div>
+              <div class="count-unit"><span class="count-value" id="minutes">--</span><span class="count-label">minutes</span></div>
+              <div class="count-unit"><span class="count-value" id="seconds">--</span><span class="count-label">secondes</span></div>
             </div>
-            <p class="countdown-note" id="countdown-note">Jusqu’au 1er janvier 2027 · minuit, heure locale</p>
+            <p class="countdown-note" id="countdown-note">Jusqu’au 1er janvier 2027 · minuit · Africa/Abidjan</p>
+            <p class="timezone-reference">Heure de référence : Abidjan (Africa/Abidjan, UTC+00:00).</p>
+            <noscript>
+              <p class="noscript-message">Le compte à rebours interactif nécessite JavaScript. Rendez-vous le 1er janvier 2027 à minuit, heure de référence Abidjan (Africa/Abidjan, UTC+00:00).</p>
+            </noscript>
           </div>
         </section>
 
-        <section class="scene" data-scene="1" aria-labelledby="scene-title-2" aria-hidden="true" inert>
-          <picture class="plane plane-far" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-2-far-mobile.svg" /><img src="/assets/scenes/scene-2-far.svg" alt="" /></picture>
-          <picture class="plane plane-mid" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-2-mid-mobile.svg" /><img src="/assets/scenes/scene-2-mid.svg" alt="" /></picture>
-          <picture class="plane plane-near" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-2-near-mobile.svg" /><img src="/assets/scenes/scene-2-near.svg" alt="" /></picture>
+        <section class="scene" id="chapitre-2" data-scene="1" aria-labelledby="scene-title-2" aria-hidden="true" inert>
+          <picture class="plane plane-far" aria-hidden="true"><source media="(max-width: 760px)" data-srcset="/assets/scenes/scene-2-far-mobile.svg" /><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/scenes/scene-2-far.svg" alt="" loading="lazy" decoding="async" fetchpriority="low" /></picture>
+          <picture class="plane plane-mid" aria-hidden="true"><source media="(max-width: 760px)" data-srcset="/assets/scenes/scene-2-mid-mobile.svg" /><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/scenes/scene-2-mid.svg" alt="" loading="lazy" decoding="async" fetchpriority="low" /></picture>
+          <picture class="plane plane-near" aria-hidden="true"><source media="(max-width: 760px)" data-srcset="/assets/scenes/scene-2-near-mobile.svg" /><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/scenes/scene-2-near.svg" alt="" loading="lazy" decoding="async" fetchpriority="low" /></picture>
           <div class="scene-copy copy-right">
             <p class="eyebrow"><span class="eyebrow-line"></span> Chapitre 02 · La ville</p>
             <h2 id="scene-title-2">La ville retient<br />son souffle</h2>
@@ -44,10 +76,10 @@
           </div>
         </section>
 
-        <section class="scene" data-scene="2" aria-labelledby="scene-title-3" aria-hidden="true" inert>
-          <picture class="plane plane-far" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-3-far-mobile.svg" /><img src="/assets/scenes/scene-3-far.svg" alt="" /></picture>
-          <picture class="plane plane-mid" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-3-mid-mobile.svg" /><img src="/assets/scenes/scene-3-mid.svg" alt="" /></picture>
-          <picture class="plane plane-near" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-3-near-mobile.svg" /><img src="/assets/scenes/scene-3-near.svg" alt="" /></picture>
+        <section class="scene" id="chapitre-3" data-scene="2" aria-labelledby="scene-title-3" aria-hidden="true" inert>
+          <picture class="plane plane-far" aria-hidden="true"><source media="(max-width: 760px)" data-srcset="/assets/scenes/scene-3-far-mobile.svg" /><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/scenes/scene-3-far.svg" alt="" loading="lazy" decoding="async" fetchpriority="low" /></picture>
+          <picture class="plane plane-mid" aria-hidden="true"><source media="(max-width: 760px)" data-srcset="/assets/scenes/scene-3-mid-mobile.svg" /><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/scenes/scene-3-mid.svg" alt="" loading="lazy" decoding="async" fetchpriority="low" /></picture>
+          <picture class="plane plane-near" aria-hidden="true"><source media="(max-width: 760px)" data-srcset="/assets/scenes/scene-3-near-mobile.svg" /><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/scenes/scene-3-near.svg" alt="" loading="lazy" decoding="async" fetchpriority="low" /></picture>
           <div class="scene-copy copy-left-low">
             <p class="eyebrow"><span class="eyebrow-line"></span> Chapitre 03 · L’instant</p>
             <h2 id="scene-title-3">Quelques secondes,<br />mille possibles</h2>
@@ -55,10 +87,10 @@
           </div>
         </section>
 
-        <section class="scene" data-scene="3" aria-labelledby="scene-title-4" aria-hidden="true" inert>
-          <picture class="plane plane-far" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-4-far-mobile.svg" /><img src="/assets/scenes/scene-4-far.svg" alt="" /></picture>
-          <picture class="plane plane-mid" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-4-mid-mobile.svg" /><img src="/assets/scenes/scene-4-mid.svg" alt="" /></picture>
-          <picture class="plane plane-near" aria-hidden="true"><source media="(max-width: 760px)" srcset="/assets/scenes/scene-4-near-mobile.svg" /><img src="/assets/scenes/scene-4-near.svg" alt="" /></picture>
+        <section class="scene" id="chapitre-4" data-scene="3" aria-labelledby="scene-title-4" aria-hidden="true" inert>
+          <picture class="plane plane-far" aria-hidden="true"><source media="(max-width: 760px)" data-srcset="/assets/scenes/scene-4-far-mobile.svg" /><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/scenes/scene-4-far.svg" alt="" loading="lazy" decoding="async" fetchpriority="low" /></picture>
+          <picture class="plane plane-mid" aria-hidden="true"><source media="(max-width: 760px)" data-srcset="/assets/scenes/scene-4-mid-mobile.svg" /><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/scenes/scene-4-mid.svg" alt="" loading="lazy" decoding="async" fetchpriority="low" /></picture>
+          <picture class="plane plane-near" aria-hidden="true"><source media="(max-width: 760px)" data-srcset="/assets/scenes/scene-4-near-mobile.svg" /><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="/assets/scenes/scene-4-near.svg" alt="" loading="lazy" decoding="async" fetchpriority="low" /></picture>
           <div class="scene-copy copy-finale">
             <p class="eyebrow"><span class="eyebrow-line"></span> Chapitre 04 · Le premier jour</p>
             <h2 id="scene-title-4">À nous,<br /><span>2027</span></h2>
@@ -74,10 +106,10 @@
 
         <nav class="chapter-nav" aria-label="Aller à un chapitre">
           <span class="chapter-progress" aria-hidden="true"><i id="progress-fill"></i></span>
-          <button type="button" class="chapter-dot is-current" data-to="0" aria-label="Chapitre 1 : Minuit" aria-current="step"><span>01</span></button>
-          <button type="button" class="chapter-dot" data-to="1" aria-label="Chapitre 2 : La ville"><span>02</span></button>
-          <button type="button" class="chapter-dot" data-to="2" aria-label="Chapitre 3 : L’instant"><span>03</span></button>
-          <button type="button" class="chapter-dot" data-to="3" aria-label="Chapitre 4 : 2027"><span>04</span></button>
+          <a class="chapter-dot is-current" href="#chapitre-1" data-to="0" aria-label="Chapitre 1 : Minuit" aria-current="step" aria-controls="chapitre-1"><span>01</span></a>
+          <a class="chapter-dot" href="#chapitre-2" data-to="1" aria-label="Chapitre 2 : La ville" aria-controls="chapitre-2"><span>02</span></a>
+          <a class="chapter-dot" href="#chapitre-3" data-to="2" aria-label="Chapitre 3 : L’instant" aria-controls="chapitre-3"><span>03</span></a>
+          <a class="chapter-dot" href="#chapitre-4" data-to="3" aria-label="Chapitre 4 : 2027" aria-controls="chapitre-4"><span>04</span></a>
         </nav>
         <p class="scroll-hint" id="scroll-hint"><span class="scroll-mouse" aria-hidden="true"></span> Faites défiler pour avancer</p>
         <p class="sr-only" id="chapter-announcement" aria-live="polite" aria-atomic="true"></p>

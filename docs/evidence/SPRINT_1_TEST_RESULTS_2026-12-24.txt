@@ -1,0 +1,77 @@
+Countdown2027 — Sprint 1 — résultats consolidés des tests et contrôles
+Date : 24 décembre 2026
+Branche : dev_sprint_1
+Commit de référence S1-T10 : 0fd64b01386bafdd7048ec5051e7a1c15cbef404
+Base main avant sprint : fdf3cc00823cfcf6db7b81f696df2fd5ba3cc615
+Node : v26.13.1
+
+$ npm test
+> countdown2027@1.0.0 test
+> node --test tests
+Ô£ö S1-T05 : toutes les commandes interactives ont un nom accessible (3.6773ms)
+Ô£ö S1-T05 : lien dÔÇÖ├®vitement et cible focalisable (1.0189ms)
+Ô£ö S1-T05 : styles de focus visibles pour les liens et boutons (0.8449ms)
+Ô£ö S1-T05 : zones interactives dÔÇÖau moins 44 px (3.7212ms)
+Ô£ö S1-T05 : contrastes des textes principaux conformes WCAG AA (5.8777ms)
+Ô£ö S1-T05 : r├®duction du mouvement prise en charge (1.9194ms)
+Ô£ö juste avant la cible : ├®tat BEFORE (272.631ms)
+Ô£ö exactement ├á la cible : ├®tat AT (3.0805ms)
+Ô£ö imm├®diatement apr├¿s la cible : maintien de AT (6.5103ms)
+Ô£ö ├á 59 secondes : maintien de AT (5.2702ms)
+Ô£ö ├á 60 secondes : passage ├á AFTER (5.191ms)
+Ô£ö juste apr├¿s 60 secondes : maintien de AFTER (7.9261ms)
+Ô£ö ouverture avant la cible : BEFORE puis AT ├á la cible (3.2467ms)
+Ô£ö ouverture exactement ├á la cible : ├®tat AT sans attente dÔÇÖun tick ult├®rieur (2.674ms)
+Ô£ö ouverture tardive pendant les 60 secondes : jamais AT (3.464ms)
+Ô£ö ouverture tardive apr├¿s expiration : AFTER et non retour ├á BEFORE (4.8893ms)
+Ô£ö reprise dÔÇÖonglet suspendu avant expiration : AT selon lÔÇÖinstant r├®el (3.0992ms)
+Ô£ö reprise apr├¿s expiration : AFTER sans AT r├®troactif (2.704ms)
+Ô£ö la d├®cision d├®pend de lÔÇÖinstant r├®el, pas du nombre de ticks (244.9191ms)
+Ô£ö AFTER reste durable pour lÔÇÖ├®v├®nement concern├® (3.8177ms)
+Ô£ö compteur non n├®gatif et mention du fuseau de r├®f├®rence conserv├®e (4.2177ms)
+Ô£ö S1-T07 : URL canonique et titre coh├®rents (2.0265ms)
+Ô£ö S1-T07 : favicon et ic├┤ne Apple pr├®sents et r├®f├®renc├®s (1.7892ms)
+Ô£ö S1-T07 : Open Graph complet et carte sociale existante (7.9136ms)
+Ô£ö S1-T07 : Twitter Card coh├®rente (2.3391ms)
+Ô£ö S1-T07 : robots.txt et sitemap.xml coh├®rents avec le domaine canonique (2.2006ms)
+Ô£ö S1-T09 : chaque chapitre poss├¿de une ancre directe et la navigation est native (5.9141ms)
+Ô£ö S1-T09 : zone dÔÇÖannonce et libell├®s de chapitres pr├®sents (2.0319ms)
+Ô£ö S1-T09 : ouverture directe sur #chapitre-3 active le bon chapitre sans le remplacer (63.2962ms)
+Ô£ö S1-T09 : le d├®filement synchronise chapitre actif, URL, aria-current et annonce (2.6823ms)
+Ô£ö S1-T09 : clic clavier sur une ancre de chapitre cible le bon chapitre (2.4274ms)
+Ô£ö S1-T09 : hashchange respecte lÔÇÖinstant demand├®, ignore les ancres inconnues et le mouvement r├®duit (3.5538ms)
+Ô£ö S1-T06 : le premier chapitre reste visible sans script (4.3931ms)
+Ô£ö S1-T06 : aucun compteur ├á z├®ro nÔÇÖest pr├®sent├® comme une valeur r├®elle (0.3928ms)
+Ô£ö S1-T06 : le compteur et les commandes JavaScript sont masqu├®s sans script (0.5168ms)
+Ô£ö S1-T06 : message de repli honn├¬te et r├®f├®rence temporelle conserv├®e (2.2262ms)
+Ô£ö S1-T06 : le style du message de repli est d├®fini (0.5059ms)
+Ô£ö S1-T08 : aucune ressource locale r├®f├®renc├®e nÔÇÖest cass├®e (20.378ms)
+Ô£ö S1-T08 : la premi├¿re sc├¿ne est prioritaire et non diff├®r├®e (0.9365ms)
+Ô£ö S1-T08 : les sc├¿nes inactives sont charg├®es de fa├ºon diff├®r├®e (0.9232ms)
+Ô£ö S1-T08 : runtime de chargement diff├®r├® activ├® ├á lÔÇÖapproche des sc├¿nes (61.4825ms)
+Ô£ö S1-T08 : compatibilit├® des hauteurs mobiles et polices non bloquantes (1.4983ms)
+Ô£ö S1-T08 : politique de cache document├®e sans configuration de d├®ploiement invent├®e (3.5208ms)
+Ô£ö S1-T10 responsive : viewport mobile, langue et absence de d├®bordement horizontal (18.8367ms)
+Ô£ö S1-T10 responsive : les quatre sc├¿nes proposent les variantes desktop et mobiles (87.9471ms)
+Ô£ö S1-T10 responsive : points de rupture mobile et desktop basse hauteur d├®finis (1.2955ms)
+Ô£ö S1-T10 responsive : typographie fluide et marges de s├®curit├® sur petits ├®crans (1.1127ms)
+Ô£ö S1-T04 / R-04 : formulation officielle du fuseau visible dans lÔÇÖinterface (3.1104ms)
+Ô£ö S1-T04 : le fuseau de r├®f├®rence reste Africa/Abidjan et la cible est construite en UTC (0.7951ms)
+Ô£ö S1-T04 : aucun compteur n├®gatif dans le code de rendu (0.5123ms)
+Ôä╣ tests 50
+Ôä╣ suites 0
+Ôä╣ pass 50
+Ôä╣ fail 0
+Ôä╣ cancelled 0
+Ôä╣ skipped 0
+Ôä╣ todo 0
+Ôä╣ duration_ms 5303.0615
+Exit code npm test : 0
+
+$ node --check app.js
+(aucune erreur de syntaxe)
+Exit code node --check app.js : 0
+
+$ git diff --check
+(aucune erreur de whitespace)
+Exit code git diff --check : 0
