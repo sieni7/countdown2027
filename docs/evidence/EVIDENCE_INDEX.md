@@ -95,6 +95,22 @@ Règles d’archivage appliquées :
 
 **Statut D-08 : archivage pérenne réalisé ; réserve non clôturée par le Builder.** Les preuves originales du Builder restent introuvables et le statut de ces preuves manquantes reste à arbitrer. La vérification indépendante de l’archive et la décision du Validator sont requises avant toute clôture.
 
+## 4. Preuves du Sprint 1 — exécution S1-T04 à S1-T10 (24 décembre 2026)
+
+Cette section complète l’inventaire sans modifier l’archive Lot A ci-dessus (21 fichiers, D-08 non clôturée).
+
+| Élément | Nature | Emplacement | Contrôle concerné |
+|---|---|---|---|
+| Journal consolidé des tests et contrôles | Sortie brute de `npm test`, `node --check app.js` et `git diff --check` | `docs/evidence/SPRINT_1_TEST_RESULTS_2026-12-24.txt` | S1-T04 à S1-T10 — 50/50 PASS |
+| Rapport de sprint | Périmètre, commits, tests, réserves, décision de fin de sprint | `docs/sprints/sprint_1/SPRINT_REPORT.md` | S1-T01 à S1-T10 |
+| Dossier d’audit final consolidé | Dossier remis à l’Auditor/Validator | `docs/sprint_reports/DOSSIER_AUDIT_FINAL_SPRINT_1_2026-12-24.md` | Audit final |
+| Matrice et limites des tests | Commandes reproductibles, couverture et limites | `docs/TESTING.md` | S1-T10 |
+| Tests automatisés | 8 fichiers Node (`node --test`) | `tests/*.test.js`, `package.json` | S1-T04 à S1-T10 |
+| Commits d’exécution | `2d54ac8`, `e363394`, `97b6389`, `1390199`, `0a9952e`, `b44d22c`, `4b01d69`, commit S1-T10 | Historique Git de `dev_sprint_1` | Traçabilité |
+| Rapport d’audit D-08 | Rapport de l’Auditor présent dans la copie de travail, non suivi et non modifié par le Builder | `docs/sprint_reports/AUDIT_ARCHIVAGE_D08_2026-12-23.md` | D-08 — non clôturée |
+
+Les preuves de cette section documentent l’exécution et les contrôles du Builder ; elles ne constituent ni un audit indépendant, ni une clôture de D-08, ni une validation du Sprint 1.
+
 ---
 
-*Identifiant documentaire : EVD-20261223-001 — version 1.1 du 23 décembre 2026 ; inventaire et archive pérenne des preuves du Lot A, D-08 non clôturée par le Builder.*
+*Identifiant documentaire : EVD-20261223-001 — version 1.1 (archive Lot A) complétée le 24 décembre 2026 par la section 4 relative au Sprint 1 ; D-08 non clôturée par le Builder.*

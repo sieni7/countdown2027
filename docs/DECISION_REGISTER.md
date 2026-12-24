@@ -1,11 +1,11 @@
 # Countdown2027 — registre des décisions et des régularisations
 
 **Identifiant documentaire :** REG-20261223-001
-**Version :** 1.1 — archivage D-08 du 23 décembre 2026
-**Date :** 23 décembre 2026
+**Version :** 1.2 — mise à jour d’exécution du Sprint 1 (S1-T04 à S1-T10) du 24 décembre 2026
+**Date :** 23 décembre 2026 (version 1.1) ; mise à jour du 24 décembre 2026 (version 1.2)
 **Projet :** Countdown2027 — `sieni7/countdown2027`
 **Branche :** `dev_sprint_1`
-**Portée :** documentaire et contractuelle uniquement. Aucune modification fonctionnelle, aucun asset, aucune configuration Netlify, aucun test applicatif et aucune modification de `main`.
+**Portée historique (version 1.1) :** documentaire et contractuelle uniquement. La version 1.2 consigne l’exécution fonctionnelle et documentaire de S1-T04 à S1-T10 ; elle ne clôture aucune réserve et ne vaut pas validation du Sprint 1.
 
 ## 1. Objet et autorité
 
@@ -71,9 +71,9 @@ Le fuseau de référence du compte à rebours est `Africa/Abidjan`. Il n’est j
 | ID | Objet | Statut | Justification |
 |---|---|---|---|
 | R-01 | Continuité de `AT` et confirmation temps réel | Ouverte (non bloquante) | Audit C-04 à C-06 PASS avec horloge simulée dans navigateur réel ; confirmation réelle au 1er janvier 2027 encore à effectuer (limite L-1) |
-| R-02 | Suspension/reprise d’onglet | Ouverte (non bloquante) | Audit C-07 PASS avec observations ; un onglet caché peut manquer `AT` ; à traiter avec la règle R-03 dans S1-T04 (non autorisée) |
-| R-03 | Durée normative de l’état `AT` | Décision enregistrée ; mise en conformité ouverte | Décision Validator du 23 décembre 2026 consignée ; le code audité ne couvre pas encore toute la sémantique 60 s puis `AFTER` ; aucune modification de code autorisée dans cette mission |
-| R-04 | Formulation officielle du fuseau | Décision enregistrée ; mise en œuvre visible ouverte | Formulation officielle : « Heure de référence : Abidjan (Africa/Abidjan, UTC+00:00). » ; interface non modifiée dans cette mission documentaire ; mise en œuvre à autoriser |
+| R-02 | Suspension/reprise d’onglet | Ouverte (non bloquante) — reprise traitée par `2d54ac8` | Audit C-07 PASS avec observations ; reprise selon l’instant réel mise en œuvre et couverte par tests simulés dans `2d54ac8` ; vérification réelle/indépendante en attente |
+| R-03 | Durée normative de l’état `AT` | Décision enregistrée ; **mise en conformité livrée — non clôturée** | Décision Validator du 23 décembre 2026 ; mise en œuvre par `2d54ac8ac87f907334dd8006ae9e06ea9002299f` et `tests/countdown-r03.test.js` (15 tests) ; audit indépendant en attente |
+| R-04 | Formulation officielle du fuseau | Décision enregistrée ; **mise en œuvre visible livrée — non clôturée** | Formulation officielle : « Heure de référence : Abidjan (Africa/Abidjan, UTC+00:00). » rendue visible par `e363394692d3b9965ad7829866bc87de9dc7748d` ; fuseau `Africa/Abidjan` inchangé ; audit indépendant en attente |
 | D-08 | Traçabilité des preuves | **Archivage réalisé — non clôturée** | 21 fichiers disponibles archivés sous `docs/evidence/lot-a/` (17 originaux Auditor, 4 reproductions Builder), SHA-256 avant/après identiques ; preuves originales Builder toujours introuvables ; vérification indépendante et décision du Validator en attente |
 | DOC-20261222-001 | Configuration et déploiement Netlify non vérifiés | Ouverte (non bloquante) | Aucun déploiement ni vérification Netlify dans cette mission |
 | S1-R-002 | Lot B interdit sans nouvelle décision du Validator | Ouverte (information) | Aucun démarrage du Lot B |
@@ -87,6 +87,35 @@ Le fuseau de référence du compte à rebours est `Africa/Abidjan`. Il n’est j
 - Aucune clôture du Lot A ni validation globale du Sprint 1 n’est prononcée.
 - Le commit de régularisation documentaire doit être poussé immédiatement sur `origin/dev_sprint_1` et les SHA local/distant vérifiés égaux.
 
+## 7. Mise à jour du 24 décembre 2026 — exécution du Sprint 1
+
+L’ordre de mission global du Builder autorise le développement continu, les contrôles consolidés, le rapport de sprint et le merge de fin de sprint dans `main` ; cette autorisation ne vaut ni validation fonctionnelle, ni clôture de réserve, ni GO Phase 1. Les restrictions historiques de la version 1.1 (« aucune fusion vers `main` », « S1-T04 à S1-T10 non autorisées ») sont conservées ci-dessus comme archive de la mission documentaire du 23 décembre 2026.
+
+### 7.1 Commits d’exécution S1-T04 à S1-T10
+
+| Tâche | Commit | Sujet / portée |
+|---|---|---|
+| S1-T04 / R-03 | `2d54ac8ac87f907334dd8006ae9e06ea9002299f` | `fix(countdown): enforce R-03 sixty-second AT state` |
+| S1-T04 / R-04 | `e363394692d3b9965ad7829866bc87de9dc7748d` | `feat(sprint-1): finalize temporal contract and reference label` |
+| S1-T05 | `97b63896c8867bebd80b53c6f8833d0642846d72` | `feat(a11y): harden focus, touch targets and contrast` |
+| S1-T06 | `139019943b185d76d471a4459286b1bc1b0c1d3d` | `feat(no-js): provide honest degraded experience` |
+| S1-T07 | `0a9952e1454505a5a5b34672540ad84267e9ad5a` | `feat(identity): add metadata, favicon and social card` |
+| S1-T08 | `b44d22cf80506a1ceb2df11a50a47ae85aa4b1fb` | `feat(perf): defer inactive scenes and harden loading` |
+| S1-T09 | `4b01d6952e3224384b7058d527374813cbe2bd56` | `feat(navigation): add deep links and synchronized chapter state` |
+| S1-T10 | `test(sprint-1): add reproducible delivery checks and documentation` | SHA exact reporté dans `docs/PROJECT_CHECKLIST.md`, `SPRINT_REPORT.md` et le dossier consolidé après commit |
+
+### 7.2 Réserves et décisions — état au 24 décembre 2026
+
+- **D-01 à D-07 et D-09 :** corrections documentaires/historiques conservées ; vérification indépendante en attente ; non clôturées par le Builder.
+- **D-08 :** archivage pérenne des 21 fichiers disponibles conservé sous `docs/evidence/lot-a/` ; preuves originales du Builder toujours introuvables ; **D-08 non clôturée**.
+- **R-01 :** confirmation réelle du 1er janvier 2027 toujours impossible avant échéance ; **ouverte**.
+- **R-02 :** reprise selon l’instant réel implémentée et testée à horloge simulée ; vérification réelle/indépendante en attente ; **ouverte**.
+- **R-03 :** mise en conformité 60 s / `AFTER` livrée par `2d54ac8` ; tests simulés 15/15 PASS ; **non clôturée**.
+- **R-04 :** formulation officielle visible livrée par `e363394` ; **non clôturée**.
+- **DOC-20261222-001 :** déploiement Netlify et configuration toujours non vérifiés ; aucune configuration de cache ou Service Worker ajouté ; **ouverte**.
+- **S1-R-002 / Phase 2 :** bloquée jusqu’au GO formel de la Phase 1 ; aucun item Phase 2 exécuté ; **verrou conservé**.
+- **Audit indépendant final et Validator :** non encore réalisés ; aucune tâche S1-T04 à S1-T10 n’est déclarée validée par le Builder.
+
 ---
 
-*Identifiant documentaire : REG-20261223-001 — version 1.1 du 23 décembre 2026 ; registre des décisions et régularisations documentaires, archivage D-08 sans clôture de réserve.*
+*Identifiant documentaire : REG-20261223-001 — version 1.2 du 24 décembre 2026 ; registre des décisions, régularisations et exécution du Sprint 1, aucune réserve clôturée par le Builder.*

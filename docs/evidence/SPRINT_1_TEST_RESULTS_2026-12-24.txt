@@ -1,0 +1,75 @@
+Countdown2027 — Sprint 1 — résultats consolidés des tests et contrôles
+Date : 24 décembre 2026
+Branche : dev_sprint_1
+Commit de référence : S1-T10 (voir historique Git)
+Node : v26.13.1
+
+$ npm test
+> countdown2027@1.0.0 test
+> node --test tests
+Ô£ö S1-T05 : toutes les commandes interactives ont un nom accessible (4.0905ms)
+Ô£ö S1-T05 : lien dÔÇÖ├®vitement et cible focalisable (1.0403ms)
+Ô£ö S1-T05 : styles de focus visibles pour les liens et boutons (0.9318ms)
+Ô£ö S1-T05 : zones interactives dÔÇÖau moins 44 px (4.9239ms)
+Ô£ö S1-T05 : contrastes des textes principaux conformes WCAG AA (3.7372ms)
+Ô£ö S1-T05 : r├®duction du mouvement prise en charge (2.4725ms)
+Ô£ö juste avant la cible : ├®tat BEFORE (248.9855ms)
+Ô£ö exactement ├á la cible : ├®tat AT (2.5909ms)
+Ô£ö imm├®diatement apr├¿s la cible : maintien de AT (5.8816ms)
+Ô£ö ├á 59 secondes : maintien de AT (5.7346ms)
+Ô£ö ├á 60 secondes : passage ├á AFTER (3.0136ms)
+Ô£ö juste apr├¿s 60 secondes : maintien de AFTER (3.1401ms)
+Ô£ö ouverture avant la cible : BEFORE puis AT ├á la cible (5.271ms)
+Ô£ö ouverture exactement ├á la cible : ├®tat AT sans attente dÔÇÖun tick ult├®rieur (2.6794ms)
+Ô£ö ouverture tardive pendant les 60 secondes : jamais AT (3.4659ms)
+Ô£ö ouverture tardive apr├¿s expiration : AFTER et non retour ├á BEFORE (3.2468ms)
+Ô£ö reprise dÔÇÖonglet suspendu avant expiration : AT selon lÔÇÖinstant r├®el (5.2228ms)
+Ô£ö reprise apr├¿s expiration : AFTER sans AT r├®troactif (2.8223ms)
+Ô£ö la d├®cision d├®pend de lÔÇÖinstant r├®el, pas du nombre de ticks (422.7812ms)
+Ô£ö AFTER reste durable pour lÔÇÖ├®v├®nement concern├® (3.5149ms)
+Ô£ö compteur non n├®gatif et mention du fuseau de r├®f├®rence conserv├®e (6.2835ms)
+Ô£ö S1-T07 : URL canonique et titre coh├®rents (2.3015ms)
+Ô£ö S1-T07 : favicon et ic├┤ne Apple pr├®sents et r├®f├®renc├®s (5.5649ms)
+Ô£ö S1-T07 : Open Graph complet et carte sociale existante (4.2663ms)
+Ô£ö S1-T07 : Twitter Card coh├®rente (2.7596ms)
+Ô£ö S1-T07 : robots.txt et sitemap.xml coh├®rents avec le domaine canonique (2.8848ms)
+Ô£ö S1-T09 : chaque chapitre poss├¿de une ancre directe et la navigation est native (4.1137ms)
+Ô£ö S1-T09 : zone dÔÇÖannonce et libell├®s de chapitres pr├®sents (4.3686ms)
+Ô£ö S1-T09 : ouverture directe sur #chapitre-3 active le bon chapitre sans le remplacer (56.1869ms)
+Ô£ö S1-T09 : le d├®filement synchronise chapitre actif, URL, aria-current et annonce (2.6746ms)
+Ô£ö S1-T09 : clic clavier sur une ancre de chapitre cible le bon chapitre (2.6232ms)
+Ô£ö S1-T09 : hashchange respecte lÔÇÖinstant demand├®, ignore les ancres inconnues et le mouvement r├®duit (6.2214ms)
+Ô£ö S1-T06 : le premier chapitre reste visible sans script (4.3841ms)
+Ô£ö S1-T06 : aucun compteur ├á z├®ro nÔÇÖest pr├®sent├® comme une valeur r├®elle (0.4431ms)
+Ô£ö S1-T06 : le compteur et les commandes JavaScript sont masqu├®s sans script (0.5677ms)
+Ô£ö S1-T06 : message de repli honn├¬te et r├®f├®rence temporelle conserv├®e (2.0684ms)
+Ô£ö S1-T06 : le style du message de repli est d├®fini (0.7844ms)
+Ô£ö S1-T08 : aucune ressource locale r├®f├®renc├®e nÔÇÖest cass├®e (21.5651ms)
+Ô£ö S1-T08 : la premi├¿re sc├¿ne est prioritaire et non diff├®r├®e (5.3767ms)
+Ô£ö S1-T08 : les sc├¿nes inactives sont charg├®es de fa├ºon diff├®r├®e (1.5408ms)
+Ô£ö S1-T08 : runtime de chargement diff├®r├® activ├® ├á lÔÇÖapproche des sc├¿nes (73.4291ms)
+Ô£ö S1-T08 : compatibilit├® des hauteurs mobiles et polices non bloquantes (1.4392ms)
+Ô£ö S1-T08 : politique de cache document├®e sans configuration de d├®ploiement invent├®e (8.4518ms)
+Ô£ö S1-T10 responsive : viewport mobile, langue et absence de d├®bordement horizontal (2.2255ms)
+Ô£ö S1-T10 responsive : les quatre sc├¿nes proposent les variantes desktop et mobiles (46.4641ms)
+Ô£ö S1-T10 responsive : points de rupture mobile et desktop basse hauteur d├®finis (3.4812ms)
+Ô£ö S1-T10 responsive : typographie fluide et marges de s├®curit├® sur petits ├®crans (1.132ms)
+Ô£ö S1-T04 / R-04 : formulation officielle du fuseau visible dans lÔÇÖinterface (1.61ms)
+Ô£ö S1-T04 : le fuseau de r├®f├®rence reste Africa/Abidjan et la cible est construite en UTC (0.4715ms)
+Ô£ö S1-T04 : aucun compteur n├®gatif dans le code de rendu (0.2605ms)
+Ôä╣ tests 50
+Ôä╣ suites 0
+Ôä╣ pass 50
+Ôä╣ fail 0
+Ôä╣ cancelled 0
+Ôä╣ skipped 0
+Ôä╣ todo 0
+Ôä╣ duration_ms 4018.9752
+Exit code npm test : 0
+
+$ node --check app.js
+Exit code node --check app.js : 0
+
+$ git diff --check
+(aucune erreur de whitespace)
+Exit code git diff --check : 0

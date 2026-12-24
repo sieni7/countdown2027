@@ -1,0 +1,13 @@
+{
+  "name": "countdown2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Countdown2027 — expérience web statique en quatre chapitres pour le Nouvel An 2027 (Africa/Abidjan).",
+  "scripts": {
+    "test": "node --test tests",
+    "check": "node --check app.js && node --test tests"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

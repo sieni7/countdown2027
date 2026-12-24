@@ -21,3 +21,26 @@ Les assets visuels actuels sont des illustrations SVG conçues par code, sépar�
 - Les polices Google sont chargées par `<link>` avec `display=swap` et préconnexions ; `styles.css` ne contient plus d’`@import` bloquant.
 - Les hauteurs combinent fallback `vh` puis `svh` pour les barres d’outils mobiles.
 - Le site est servi par Netlify en fichiers statiques. Aucun Service Worker ni configuration de cache personnalisée n’est versionné (`netlify.toml` et `_headers` absents) : les ressources versionnées dans Git suivent le cache HTTP par défaut de la plateforme. Toute règle de cache personnalisée devra faire l’objet d’une décision de déploiement distincte.
+
+## Tests et contrôles
+
+Les contrôles sont reproductibles sans dépendance externe avec Node.js 20 ou supérieur :
+
+```bash
+npm test
+npm run check
+```
+
+La matrice détaillée, les limites connues et la conservation des résultats sont documentées dans [`docs/TESTING.md`](docs/TESTING.md).
+
+## Documentation de livraison
+
+- [`docs/sprints/sprint_1/SPRINT_REPORT.md`](docs/sprints/sprint_1/SPRINT_REPORT.md) — rapport de livraison du Sprint 1 (périmètre, commits, tests, réserves).
+- [`docs/sprint_reports/DOSSIER_AUDIT_FINAL_SPRINT_1_2026-12-24.md`](docs/sprint_reports/DOSSIER_AUDIT_FINAL_SPRINT_1_2026-12-24.md) — dossier consolidé remis à l’audit indépendant final.
+- [`docs/PROJECT_CHECKLIST.md`](docs/PROJECT_CHECKLIST.md) — état courant, réserves et reprise.
+- [`docs/DECISION_REGISTER.md`](docs/DECISION_REGISTER.md) — décisions du Validator et suivi des réserves.
+- [`docs/PROJECT_GOVERNANCE.md`](docs/PROJECT_GOVERNANCE.md) — protocole d’exécution, rôles et cycle de tâche.
+- [`docs/evidence/EVIDENCE_INDEX.md`](docs/evidence/EVIDENCE_INDEX.md) — inventaire des preuves et archive Lot A (D-08 préservée).
+- [`docs/evidence/SPRINT_1_TEST_RESULTS_2026-12-24.txt`](docs/evidence/SPRINT_1_TEST_RESULTS_2026-12-24.txt) — journal brut des contrôles consolidés du Sprint 1.
+
+L’audit indépendant final et la décision du Validator restent à réaliser : le Builder ne clôture aucune réserve et ne valide pas le Sprint 1.
